@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>每周招股书精读 · 研究档案</title>
+<style>
+:root{color-scheme:light;--bg:#f7f8fa;--paper:#fff;--ink:#222b38;--muted:#687484;--line:#e1e5e9;--accent:#22578a;--header:#f0f4f8;--side:290px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;font-size:16px;line-height:1.8}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}aside{position:fixed;inset:0 auto 0 0;width:var(--side);padding:25px 18px;overflow:auto;background:var(--paper);border-right:1px solid var(--line)}aside h2{font-size:18px;margin:0 0 6px}aside p{font-size:12px;line-height:1.6;color:var(--muted)}#search{width:100%;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:11px;font:inherit;font-size:13px;outline:none}#search:focus{border-color:var(--accent)}#toc a{display:block;font-size:13px;padding:9px 5px;line-height:1.5;border-bottom:1px solid var(--line)}#toc time{display:block;font-size:11px;color:var(--muted)}#status{font-size:12px;color:var(--muted);padding:10px 0}.controls{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}button{font:inherit;font-size:12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink);padding:6px 10px;cursor:pointer}button:hover{border-color:var(--accent)}main{margin-left:var(--side);max-width:1230px;padding:36px 40px 60px}.hero{padding:25px 30px;background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-bottom:26px}.hero h1{font-size:30px;line-height:1.3;margin:0 0 9px;letter-spacing:-.5px}.hero p{margin:9px 0;color:var(--muted);font-size:14px}.meta{font-size:13px;color:var(--accent);font-weight:600}.report{background:var(--paper);border:1px solid var(--line);border-radius:10px;margin-bottom:25px;padding:34px 40px;overflow-wrap:anywhere}.report-header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px}.report-header time{font-size:14px;font-weight:600;color:var(--accent)}.report-header h1{font-size:26px;line-height:1.35;margin:9px 0 0}.estimated{font-size:11px;color:var(--muted);margin-left:10px}.report-body h2{font-size:21px;line-height:1.5;margin:32px 0 12px;border-left:3px solid var(--accent);padding-left:12px}.report-body h2:first-child{margin-top:0}.report-body h3{font-size:18px}.report-body p{margin:12px 0}.report-body table{width:100%;border-collapse:collapse;table-layout:auto;font-size:14px;margin:18px 0 22px;font-variant-numeric:tabular-nums}.report-body td,.report-body th{padding:8px 11px;border-bottom:1px solid var(--line);vertical-align:top}.report-body th{background:var(--header);font-weight:600;text-align:left}.report-body td:nth-child(n+2){text-align:right}.sources{border-top:1px solid var(--line);padding-top:12px;margin-top:24px;font-size:13px;color:var(--muted)}.sources h3{font-size:14px;color:var(--ink)}.sources ul{padding-left:20px}.back{display:block;margin-top:16px;font-size:12px;text-align:right}.report[hidden],#toc a[hidden]{display:none}#empty{display:none;background:var(--paper);padding:25px;border-radius:8px}dialog{width:min(700px,94vw);border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:24px}dialog::backdrop{background:#0006}dialog input,dialog textarea{display:block;width:100%;padding:9px;margin:4px 0 12px;font:inherit;font-size:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:5px}dialog textarea{min-height:220px;resize:vertical}dialog label{font-size:13px;color:var(--muted)}.pasted{white-space:pre-wrap}.dialog-buttons{display:flex;justify-content:flex-end;gap:9px}.night{color-scheme:dark;--bg:#171a20;--paper:#21252c;--ink:#e7eaf0;--muted:#a3adbd;--line:#383e48;--accent:#8ab8e5;--header:#2c333e}@media(max-width:800px){aside{position:static;width:auto;max-height:370px;border-right:0;border-bottom:1px solid var(--line);padding:15px 20px}main{margin:0;padding:16px}.hero,.report{padding:22px 18px}.hero h1{font-size:25px}.report-header h1{font-size:22px}.report-body table{font-size:13px}}@media print{aside,.controls,.back,dialog{display:none!important}main{margin:0;padding:0;max-width:none}.report{border:0;border-radius:0;break-before:page}body{background:white;color:black}}
+</style></head><body><aside><h2>招股书精读档案</h2><p>单文件 · 离线阅读 · 全文搜索</p><input id="search" type="search" placeholder="搜索公司、术语、行业…" aria-label="全文搜索"><div id="status"></div><div class="controls"><button id="clear">显示全部</button><button id="theme">夜间模式</button><button id="append">追加一期</button><button id="save">导出 HTML</button></div><nav id="toc" aria-label="按日期索引"></nav></aside><main id="top"><section class="hero"><div class="meta" id="count"></div><h1>每周招股书精读</h1><p>商业模式 · 财务质量 · 现金流 · 资本配置 · 估值</p><p>可直接使用浏览器的 Ctrl+F / ⌘F 搜索全文，或通过左侧搜索筛选报告。正文为当前对话中历史报告的结构化整理版，非逐字聊天导出；保留主要经营数据、核心分析、风险、估值和追踪问题。原报告未明确标注的早期日期按周序推算，已标记。历史数据及原链接未重新联网核验，不能替代原始监管文件。</p><p>更新方式：将此文件发回对话，我可在原文件中追加新一期并返回更新版；也可在本页使用“追加一期”，粘贴新报告并点击“导出 HTML”。本地文件不会自动同步。</p></section><div id="empty">没有匹配的报告。</div><div id="reports"><article class="report" id="report-2026-11-30" data-date="2026-11-30" data-title="Figma"><header class="report-header"><time datetime="2026-11-30">2026-11-30</time><h1>Figma</h1></header><div class="report-body"><h2>Figma｜美国协作设计软件</h2>
+<p>原始文件：Form 424B4，招股书2025年7月30日、SEC申报7月31日；补充2025财年业绩。历史经典文件，本期仅一家公司，原报告未充分核验第二家。2012年成立，浏览器数字设计与团队协作；免费转付费、席位扩张、升级及交叉销售。转换成本来自设计文件、组件库、工作流，协作网络效应主要在组织内部。竞争Adobe、Canva、Sketch、AI原生开发工具；AI可能绕过设计稿，也可能令Figma成为统一协作入口，尚待验证。</p>
+<table>
+<thead>
+<tr>
+  <th>百万美元</th>
+  <th style="text-align:right">2024</th>
+  <th style="text-align:right">2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">749.0</td>
+  <td style="text-align:right">1055.8</td>
+</tr>
+<tr>
+  <td>增长率</td>
+  <td style="text-align:right">48.3%</td>
+  <td style="text-align:right">41.0%</td>
+</tr>
+<tr>
+  <td>毛利</td>
+  <td style="text-align:right">661.5</td>
+  <td style="text-align:right">870.3</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">88.3%</td>
+  <td style="text-align:right">82.4%</td>
+</tr>
+<tr>
+  <td>研发费用率</td>
+  <td style="text-align:right">100.3%</td>
+  <td style="text-align:right">97.5%</td>
+</tr>
+<tr>
+  <td>销售费用率</td>
+  <td style="text-align:right">63.0%</td>
+  <td style="text-align:right">54.5%</td>
+</tr>
+<tr>
+  <td>管理费用率</td>
+  <td style="text-align:right">42.2%</td>
+  <td style="text-align:right">52.6%</td>
+</tr>
+<tr>
+  <td>GAAP经营利润率</td>
+  <td style="text-align:right">-117.1%</td>
+  <td style="text-align:right">-122.2%</td>
+</tr>
+</tbody>
+</table>
+<p>2023收入504.9M。毛利下降5.9个百分点，需拆AI推理、云、SBC。NRR 2023末122%、2024末134%、2025年3月132%；ARR超过10万美元客户630→963→1031。NRR反映同一客户群续费、增购、降级和流失后的收入变化，不能保证未来。2023净利7.38亿美元、2024亏7.32亿；Adobe终止收购补偿及集中SBC扭曲利润。2024 GAAP经营率-117%、调整后+17%；股权激励虽非即时现金却有稀释成本。</p>
+<table>
+<thead>
+<tr>
+  <th>百万美元</th>
+  <th style="text-align:right">2023</th>
+  <th style="text-align:right">2024</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">1047.3</td>
+  <td style="text-align:right">-61.7</td>
+</tr>
+<tr>
+  <td>CapEx</td>
+  <td style="text-align:right">6.4</td>
+  <td style="text-align:right">6.5</td>
+</tr>
+<tr>
+  <td>简单FCF</td>
+  <td style="text-align:right">1041.0</td>
+  <td style="text-align:right">-68.2</td>
+</tr>
+<tr>
+  <td>调整后FCF</td>
+  <td style="text-align:right">91.8</td>
+  <td style="text-align:right">181.3</td>
+</tr>
+<tr>
+  <td>调整后FCF率</td>
+  <td style="text-align:right">18.2%</td>
+  <td style="text-align:right">24.2%</td>
+</tr>
+</tbody>
+</table>
+<p>2024 CapEx占收入0.87%，但研发、AI及获客仍属经营投入。前五客户/云采购比例未完整核实；云基础设施、模型供应商、人才是关键依赖。IPO 33美元，公司新发约1247万股，毛4.12亿美元；净资拟偿还RSU结算税款相关循环借款约3.305亿。多类别普通股，公众经济权与投票权分离。需追踪创始人投票、SBC、解禁与摊薄股数。</p>
+<p>估值不宜直接使用历史PE。原报告提供两个可交互模型，下面保留其计算逻辑。假设2025年收入10.55788亿美元、未来5年增长25%、第五年FCF率25%、市值/FCF倍数30；第五年收入约32.22亿、FCF约8.05亿、假设股权价值约241.65亿，未折现，未计分红、净债务及稀释。另以初始FCF指数100、年增长15%、股数年增长5%，5年企业FCF指数约201.1、每股FCF约157.6，年均每股增长约9.52%。两模型均为假设而非预测。</p>
+<h2>芒格式解读与费曼学习闭环</h2>
+<p>核心：订阅、协作转换成本、低固定资产、高研发、AI与SBC风险。追踪NRR、毛利、研发率、FCF率、SBC/收入、完全摊薄股数、每股FCF、ROIC。企业总现金流增长不同于每股现金流增长。Figma证明产品需求，但长期股东回报仍需正常化利润、AI成本、稀释与估值验证。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">SEC EDGAR：Figma文件检索（通用入口）</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-11-23" data-date="2026-11-23" data-title="国星宇航 × SOLV Energy"><header class="report-header"><time datetime="2026-11-23">2026-11-23</time><h1>国星宇航 × SOLV Energy</h1></header><div class="report-body"><h2>国星宇航（Adaspace）｜中国商业航天</h2>
+<p>港交所全球发售招股章程，2026年11月5日，06935。卫星制造、卫星应用、遥感、空间计算与AI，政府、国企、科技、科研及通信客户。Frost &amp; Sullivan估2025中国民营卫星相关业务收入第七、2.1%份额，非定价权证明。</p>
+<table>
+<thead>
+<tr>
+  <th>亿元人民币</th>
+  <th style="text-align:right">2024</th>
+  <th style="text-align:right">2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">5.53</td>
+  <td style="text-align:right">7.03</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">38.0%</td>
+  <td style="text-align:right">20.4%</td>
+</tr>
+<tr>
+  <td>净亏损</td>
+  <td style="text-align:right">-1.77</td>
+  <td style="text-align:right">-2.56</td>
+</tr>
+<tr>
+  <td>研发</td>
+  <td style="text-align:right">1.42</td>
+  <td style="text-align:right">1.52</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-2.13</td>
+  <td style="text-align:right">+0.08</td>
+</tr>
+</tbody>
+</table>
+<p>2026H1收入2.26、亏1.51、毛利39.3%，2025增长27%但高毛利影像项目减少。2025前五客户78%、前五供应商58.3%，H1前五客户91.1%。2026年6月底国企或主导项目贸易票据应收5.46亿（73.1%），超过一年账龄3.05亿；H1 CFO改善至6120万，公司提示全年可能再流出。供应商为卫星材料、软硬件和发射。拟全球发售约3012万H股，最高33.20港元，最终价格及摊薄股数需核。募资用于卫星研发制造、空间计算网络及业务发展，具体分配、治理及主要股东未完整复核。追踪应收账龄、订单回款、制造毛利、发射交付、CapEx、太空计算独立收入。</p>
+<h2>SOLV Energy｜美国光伏储能EPC与运维</h2>
+<p>SEC S-1，2026年公开注册文件，研究IPO及后续发行披露。大型光伏与储能工程设计、采购、施工、运维，收入来自合同而非自有售电资产。优势交付、安全、质量、供应链及客户；风险固定价合同、延期、成本超支和投资周期。</p>
+<table>
+<thead>
+<tr>
+  <th>亿美元</th>
+  <th style="text-align:right">2024</th>
+  <th style="text-align:right">2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">18.48</td>
+  <td style="text-align:right">24.90</td>
+</tr>
+<tr>
+  <td>同比</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">+34.8%</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">1.18</td>
+  <td style="text-align:right">3.32</td>
+</tr>
+<tr>
+  <td>投资现金流</td>
+  <td style="text-align:right">-0.08</td>
+  <td style="text-align:right">-0.77</td>
+</tr>
+</tbody>
+</table>
+<p>CFO改善受利润及营运资金，投资流非CapEx，毛利和费用率未完整复核。大型开发商和项目业主，组件逆变器储能及分包商；前五集中度未核实。增长要拆新合同、订单转化、价格、并购、运维。Up-C，25美元发行净5.525亿，通过购买LLC权益投入，其中4.056亿偿定期贷款；TRA分享未来税益，American Securities仍控制。A类流通股不是全部经济权益，完整摊薄、LLC、债务和TRA未统一，不给确定估值。追踪合同利润、订单、合同资产应收、营运资金、CFO、CapEx、TRA。</p>
+<h2>芒格式结论及费曼练习</h2>
+<p>两家公司都增长，现金回报取决于收入确认、交付成本、客户付款周期、研发资本开支及经济权益分配。国星是技术商业化与应收案例，SOLV是工程现金转换及复杂股权案例。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110500055.pdf" target="_blank" rel="noopener noreferrer">国星宇航 HKEX招股书</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2065636/000119312526239368/d150146ds1.htm" target="_blank" rel="noopener noreferrer">SOLV Energy SEC S-1</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-11-16" data-date="2026-11-16" data-title="Aggreko × Windward Bio"><header class="report-header"><time datetime="2026-11-16">2026-11-16</time><h1>Aggreko × Windward Bio</h1></header><div class="report-body"><h2>Aggreko｜全球临时电力、温控服务</h2>
+<p>SEC F-1/A，2026年11月12日。格拉斯哥运营总部、开曼拟上市主体，约17GW设备、80多国，为数据中心、工业、公用事业、矿山、活动、救灾提供租赁、设计、安装、运维、燃料。竞争设备租赁、电力服务、本地承包商及自建供电；设备调度和响应能力为壁垒，市场规模是估算。</p>
+<table>
+<thead>
+<tr>
+  <th>百万美元</th>
+  <th style="text-align:right">FY2024</th>
+  <th style="text-align:right">FY2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>净收入</td>
+  <td style="text-align:right">2854</td>
+  <td style="text-align:right">3416</td>
+</tr>
+<tr>
+  <td>增速</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">+19.7%</td>
+</tr>
+<tr>
+  <td>调整后EBITDA</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">约1300</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">约37%</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">-113</td>
+</tr>
+</tbody>
+</table>
+<p>FY2025截至2026年1月3日，利息及外汇647M、折旧摊销543M，CFO 428M、投资净流出1167M（合计-739M非严格FCF）。截至2026年10月3日九个月CFO112M（上年226），应收、应计、预付款占用。美洲1848M（+42%）、欧洲721M（+28%，含并购）、中东非洲亚太588M（+6%）。服务14000余客户，前十集中度未复核；供应设备、发动机、储能燃料，需查维护替换。2026年初债务约59亿美元，PE重组，发行价格及净资未定；需查偿债、控制权、关联交易、旧股。估值看正常化FCF而非调整后EBITDA；追踪设备利用率、维持/扩张CapEx、CFO转换、利率汇率燃料及数据中心周期。</p>
+<h2>Windward Bio｜瑞士临床抗体研发</h2>
+<p>SEC F-1/A 2026年11月9日，定价11月12日。2024年成立、2025年运营，长效抗体WIN378针对TSLP、WIN027等。外部授权缩短发现阶段但需前付款、里程碑和销售分成。哮喘及炎症成熟药物竞争，长间隔给药需临床验证。无产品收入，毛利及客户集中度不适用；依赖外部研发制造。</p>
+<table>
+<thead>
+<tr>
+  <th>百万美元</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>产品收入</td>
+  <td style="text-align:right">0</td>
+  <td style="text-align:right">0</td>
+</tr>
+<tr>
+  <td>净亏</td>
+  <td style="text-align:right">-48.3</td>
+  <td style="text-align:right">-42.6</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-33.3</td>
+  <td style="text-align:right">-25.9</td>
+</tr>
+</tbody>
+</table>
+<p>H1现金流同比多流出16.2M，9月底初估现金证券181.8M。WIN378前期40M（现金20、股权20）、开发里程碑最高320M（另有10M）、销售最高600M；WIN027前期30M、开发100M、销售570M，另分级销售提成。里程碑为条件付款非已发生负债。17美元发行10294117股，毛175M；IPO与同步私募预计净203.8M（按F-1/A假设）。用于WIN378及其他管线、双抗、营运。部分B轮投资者2026年10月放弃第二批55M承诺。完全摊薄股数含优先转换、认股权证、私募尚未统一核实；不能以新发股数估市值。PE/P/S不适用，风险调整管线应扣制造、研发、里程碑、提成及稀释。追踪疗效、给药频率、安全、许可付款、现金及稀释。</p>
+<h2>芒格式结论与费曼学习</h2>
+<p>拥有设备或药物权益并不等于独占资产收益。设备应按生命周期扣维护、更新、融资；药物应扣失败成本、授权对价、分成和稀释。两者均需更多数据才能定价。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2134090/000110465926126335/tmm-20261112xf1a.htm" target="_blank" rel="noopener noreferrer">Aggreko SEC F-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653df1a.htm" target="_blank" rel="noopener noreferrer">Windward SEC F-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2145089/000119312526458885/d190875dfwp.htm" target="_blank" rel="noopener noreferrer">Windward SEC定价公告</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-11-09" data-date="2026-11-09" data-title="South Eastern Coalfields × Parabolic Technologies"><header class="report-header"><time datetime="2026-11-09">2026-11-09</time><h1>South Eastern Coalfields × Parabolic Technologies</h1></header><div class="report-body"><h2>South Eastern Coalfields（SECL）｜印度国有煤矿</h2>
+<p>DRHP 2026年11月1日版本，SEBI 11月4日公布。Coal India旗下，2026年9月底53矿（19露天、34地下），FY2026产1.763亿吨，占印度16.94%。矿权、矿山规模和运输资源；非炼焦原煤几乎全部产品收入，电力客户66.39%。风险能源转型、环保、运输、资源寿命和成本。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>营业收入</td>
+  <td style="text-align:right">29998</td>
+  <td style="text-align:right">32957</td>
+</tr>
+<tr>
+  <td>EBITDA</td>
+  <td style="text-align:right">8631</td>
+  <td style="text-align:right">9365</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">4540</td>
+  <td style="text-align:right">4755</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">28.8%</td>
+  <td style="text-align:right">28.4%</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">15.1%</td>
+  <td style="text-align:right">14.4%</td>
+</tr>
+</tbody>
+</table>
+<p>FY2024收入32784、净利6931。FY2026 CFO 8980 crore（净利1.89倍），应收约14天；维持性CapEx及矿山剥离、修复未完整核实，不算FCF。前十客户52.31%收入、前十合同供应商66.71%合同费。Coal India全资，拟售最多66.81 crore股，全旧股，无公司募资。治理关注派驻管理及母公司交易。无发行价，净利4754.59 crore×8/12/16倍PE为38037/57055/76073 crore情景。追踪煤价、单位开采成本、矿山寿命、维持CapEx、修复负债、关联交易。</p>
+<h2>Parabolic Technologies｜美国营销SaaS并购</h2>
+<p>SEC 424B4，2026年11月6日，前Banzai International，后续融资非首次IPO。收购营销、视频、互动、分析软件，订阅与交叉销售；并购收入不同有机增长，竞争大型营销平台及细分SaaS。</p>
+<table>
+<thead>
+<tr>
+  <th>百万美元</th>
+  <th style="text-align:right">FY2024</th>
+  <th style="text-align:right">FY2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">4.53</td>
+  <td style="text-align:right">12.16</td>
+</tr>
+<tr>
+  <td>毛利</td>
+  <td style="text-align:right">3.11</td>
+  <td style="text-align:right">9.97</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">68.6%</td>
+  <td style="text-align:right">82.0%</td>
+</tr>
+<tr>
+  <td>经营亏</td>
+  <td style="text-align:right">-13.47</td>
+  <td style="text-align:right">-18.47</td>
+</tr>
+<tr>
+  <td>净亏</td>
+  <td style="text-align:right">-31.51</td>
+  <td style="text-align:right">-22.49</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-9.58</td>
+  <td style="text-align:right">-15.71</td>
+</tr>
+</tbody>
+</table>
+<p>FY2025收入+168.6%含多项收购；管理费用27.29M为收入2.24倍。2026H1收入4.97M（上年6.51，-23.6%）、经营亏10.17、CFO -9.37、融资+9.72、6月底现金.646M。11月4日定价、5日完成约13.5M发行，营运、一般及偿债；需核对认股权证、转换、反向拆股和完全摊薄股本。累计15万客户不是付费订阅客户，未发现单一超10%证据但需核实，云依赖AWS、Google Cloud。治理关注融资、债务转换、商誉、股权薪酬。持续亏损PE不适用，并购及收入下滑使P/S不可靠，原报告未完成摊薄估值。追踪有机增长、ARR/NRR、留存、收购贡献、费用、烧钱、摊薄。</p>
+<h2>芒格式结论与费曼学习</h2>
+<p>资源企业要扣除资源消耗、维护及修复；软件企业要扣除运营、研发、销售、收购及稀释。高毛利不等于高现金回报。原报告未完整复核SECL资本开支和供应商附注，未给标准ROIC和完整估值。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;smid=10&amp;ssid=15" target="_blank" rel="noopener noreferrer">SEBI招股文件入口</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1826011/000149315226050319/0001493152-26-050319-index.htm" target="_blank" rel="noopener noreferrer">Parabolic SEC最终申报记录</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-11-02" data-date="2026-11-02" data-title="Anthropic × Carlsberg India"><header class="report-header"><time datetime="2026-11-02">2026-11-02</time><h1>Anthropic × Carlsberg India</h1></header><div class="report-body"><h2>Anthropic｜美国AI模型与企业软件</h2>
+<p>SEC S-1，2026年10月26日，拟ANT，价格数量未定。2021年成立，Claude、API、Claude Code；2026H1按量131亿美元（80%）、订阅32亿（20%）。主要竞争OpenAI、Google及开源，核心模型能力、推理成本、安全、算力、开发生态。2026年9月底过去12月收入超10万美元客户11900+、超100万1900+、超1000万约250；NRR约900%为公司口径，早期扩张不能外推。按量增加收入也增加推理成本。</p>
+<table>
+<thead>
+<tr>
+  <th>亿美元</th>
+  <th style="text-align:right">2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">45.85</td>
+  <td style="text-align:right">162.86</td>
+</tr>
+<tr>
+  <td>算力及基础设施费用</td>
+  <td style="text-align:right">73.26</td>
+  <td style="text-align:right">89.45</td>
+</tr>
+<tr>
+  <td>经营亏损</td>
+  <td style="text-align:right">-80.60</td>
+  <td style="text-align:right">-6.93</td>
+</tr>
+<tr>
+  <td>净亏损</td>
+  <td style="text-align:right">-419.65</td>
+  <td style="text-align:right">-807.48</td>
+</tr>
+<tr>
+  <td>收入成本（职能分类附注）</td>
+  <td style="text-align:right">27.73</td>
+  <td style="text-align:right">23.80</td>
+</tr>
+<tr>
+  <td>计算毛利率</td>
+  <td style="text-align:right">39.5%</td>
+  <td style="text-align:right">85.4%</td>
+</tr>
+</tbody>
+</table>
+<p>807.48亿亏损中公允价值变动损失723.88亿，主要非现金；经营率-4.3%，不能将全部亏损当烧钱，也不能忽视研发。2026H1研发97.41亿（训练、内部算力等），毛利未纳入全部竞争成本。CFO 39.29亿、固定资产购置4.82亿、简单FCF34.47亿；营运资金及未来承诺影响可持续性。2026年6月底固定/最低保证采购承诺2656亿美元，期限1—20年；现金证券1316.51亿，不能直接相减。后续算力协议部分最低采购、照付不议、长期租赁，部分可取消或交付融资为条件，不可简单相加。效率提升未必归股东，竞争降价可能转给客户。9月前五客户25%、无单一超10%；H1云市场渠道48%收入，云商兼供应商、渠道、融资方及潜在对手。拟A类新股及老股，资金算力、研发、人才、收购、RSU税。PBC，Founder LLC特殊F类50.1%投票，Long-Term Benefit Trust T类通常选任董事会多数，公众控制权有限。无正式估值；假设1/1.5/2万亿美元市值除H1简单年化325.72亿美元，分别30.7/46.1/61.4倍P/S。追踪单位推理成本、研发、算力利用率、采购承诺、CFO、发行价稀释。</p>
+<h2>Carlsberg India｜印度啤酒品牌制造</h2>
+<p>UDRHP-I 2026年10月27日签署，29日SEBI公开。2006年成立，Tuborg、Carlsberg、Kronenbourg 1664；7自有厂、9第三方、约8万持牌网点。CRISIL估16重点邦市场份额21.9%非全国。竞争United Breweries等。FY2026含消费税营业收入8708.79 crore、扣税净收入3891.96，差4816.83，利润率采用Net Revenue。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>净收入（₹ crore）</td>
+  <td style="text-align:right">3438</td>
+  <td style="text-align:right">3892</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">49.49%</td>
+  <td style="text-align:right">50.03%</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">19.85%</td>
+  <td style="text-align:right">20.90%</td>
+</tr>
+<tr>
+  <td>净利润（₹ crore）</td>
+  <td style="text-align:right">438</td>
+  <td style="text-align:right">535</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">12.74%</td>
+  <td style="text-align:right">13.73%</td>
+</tr>
+<tr>
+  <td>CFO（₹ crore）</td>
+  <td style="text-align:right">482</td>
+  <td style="text-align:right">301</td>
+</tr>
+<tr>
+  <td>简单FCF（₹ crore）</td>
+  <td style="text-align:right">401</td>
+  <td style="text-align:right">157</td>
+</tr>
+</tbody>
+</table>
+<p>2026年4—6月净收入+21.5%、销量+16.9%、EBITDA -4.1%、净利-3.9%，EBITDA率22.06%→17.41%，推广57.08 crore（上年32.46）。FY2026销量+8.4%、每百升净收入₹5735→6011、高端超高端21.30%（FY24）→24.72%。州级监管限制自由提价。Tuborg Strong 72.6%销售、前五客户46.3%、前十原料包装供应商68.64%、七重点邦91.34%，销售为Gross Sales口径。CFO/净利110%→56%；应收增148、库存61、其他经营资产213（含预付消费税）、应付增186 crore。FY2026派息628 crore超过利润与FCF；净资产回报24.87%、行业标准ROCE约32.8%、调整后61.70%（扣部分资本，不可直接比ROIC）。IPO最多86418887股，100% South Asian Breweries老股，原股本5.761亿，母公司约100%→85%，公司无资金，关注品牌授权和关联采购、税务。无正式发行价，FY26 EPS₹9.28，假设₹300/400/500对应32.3/43.1/53.9倍PE。追踪销量、单位售价、营销费率、现金转换、税收与股息、定价。</p>
+<h2>芒格式解读与费曼学习闭环</h2>
+<p>Anthropic需要证明新增收入覆盖推理、持续模型研发和基础设施资本占用；Carlsberg要证明净利加非现金费用减营运资金与维持CapEx后有可分配现金。最小验证分别看经营现金流/算力承诺、CFO/净利润。竞争优势只有在支付维持优势的全部经济成本后仍能创造超额现金回报，才有投资意义。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;smid=10&amp;ssid=15" target="_blank" rel="noopener noreferrer">SEBI招股文件入口</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-10-26" data-date="2026-10-26" data-title="Jio Platforms × Lycia Therapeutics"><header class="report-header"><time datetime="2026-10-26">2026-10-26</time><h1>Jio Platforms × Lycia Therapeutics</h1></header><div class="report-body"><h2>Jio Platforms｜印度电信与数字服务</h2>
+<p>RHP 2026年10月14日提交、SEBI 15日列示；10月23日认购结束，暂定28日上市（历史报告时点）。Reliance Industries旗下，RJIL为核心，FY2026贡献收入87.74%、EBITDA 94.88%、净利93.76%。移动预后付费、家庭光纤/FWA、企业网络及数字技术服务；竞争Bharti Airtel、Vodafone Idea等。5.244亿客户，净增3620万；ARPU FY24 ₹181.7、FY25 ₹206.2、FY26 ₹214。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">128218.4</td>
+  <td style="text-align:right">146885.3</td>
+</tr>
+<tr>
+  <td>EBITDA</td>
+  <td style="text-align:right">64170.0</td>
+  <td style="text-align:right">76255.4</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">50.05%</td>
+  <td style="text-align:right">51.91%</td>
+</tr>
+<tr>
+  <td>净利</td>
+  <td style="text-align:right">26109.0</td>
+  <td style="text-align:right">30049.1</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">20.36%</td>
+  <td style="text-align:right">20.46%</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">6815.6*</td>
+  <td style="text-align:right">7755.6*</td>
+</tr>
+</tbody>
+</table>
+<p>FY2024收入109558.1、EBITDA54958.7、净利21423.2、CFO表列5766.2。*原报告现金流表与正文数量级不一致；正文称FY2026 CFO 77556 crore、投资净流出43590、融资净流出25420，需回原文件校正，不应当作已验证数值。EBITDA减现金CapEx FY24 1449.1、FY25 19902、FY26 42071.1，为公司定义。预付费77.08%收入，Reliance Retail独家分销；360537通信塔中Summit Digitel 174451，Jio Digital Fibre约98%光纤。拟新发2.7亿股、₹1065—1119、上限30213 crore（按股数×价格；以最终文件为准），无老股，偿RJIL借款及一般。Reliance 66.43%→64.48%。上限发行后约920.9 crore股、市值约10.30 lakh crore，FY2026 PE34.3倍，按0.36倍净杠杆估EV/EBITDA约14倍。追踪ARPU、净增、家庭企业数字收入、CapEx/CFO、分销及基础设施关联、净债务与ROIC。</p>
+<h2>Lycia Therapeutics｜美国临床生物技术</h2>
+<p>SEC 424B4，2026年10月23日申报，招股书22日，LYCA。LYTAC溶酶体靶向嵌合体清除细胞外蛋白。LCA-0061 IgE I期、LCA-0062 IND准备、LCA-0321 Graves病I期；现有抗IgE药物omalizumab等竞争。早期健康过敏体质受试者单次70mg报告平均最大IgE降幅96%，不等于患者临床疗效；LCA-0321数据预计2027年。Eli Lilly合作2026年2月终止，无产品销售。</p>
+<table>
+<thead>
+<tr>
+  <th>百万美元</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>合作收入</td>
+  <td style="text-align:right">6.741</td>
+  <td style="text-align:right">0</td>
+</tr>
+<tr>
+  <td>研发</td>
+  <td style="text-align:right">40.507</td>
+  <td style="text-align:right">17.312</td>
+</tr>
+<tr>
+  <td>管理</td>
+  <td style="text-align:right">6.112</td>
+  <td style="text-align:right">3.558</td>
+</tr>
+<tr>
+  <td>净亏</td>
+  <td style="text-align:right">36.460</td>
+  <td style="text-align:right">19.196</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-51.4</td>
+  <td style="text-align:right">-18.1</td>
+</tr>
+</tbody>
+</table>
+<p>FY2024合作14.936、研发41.069、管理6.400、净亏26.503、CFO -29.5。历史合作全部Lilly；依赖CRO/CDMO等，未量化采购集中度。6月底现金证券148.1M、累计亏136.8M，6月D轮净7500万，9月底初估138.2M。IPO 1764万股×18美元，毛317.5M、净290.7M（超额净335M），用于三管线、其他研发营运。管理层预计支持至2029H2，非保证；9月底现金加预计净资约428.9M。优先股转3414万普通股，发行后5503万（新股32.1%），少数股东书面同意、特别大会和董事罢免有限制。隐含市值991M，无产品收入PE/P/S不适用。追踪患者疗效、重复给药安全、Graves结果、合作、烧钱、稀释。</p>
+<h2>横向结论</h2>
+<p>Jio靠真实盈利和现金流支撑估值，Lycia靠临床里程碑和融资跑道支撑未来期权价值；不能采用同一估值逻辑。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;smid=10&amp;ssid=15" target="_blank" rel="noopener noreferrer">SEBI招股文件入口</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-10-19" data-date="2026-10-19" data-title="江苏瘦西湖文旅 × Zetwerk"><header class="report-header"><time datetime="2026-10-19">2026-10-19</time><h1>江苏瘦西湖文旅 × Zetwerk</h1></header><div class="report-body"><h2>江苏瘦西湖文旅｜香港，旅游运营</h2>
+<p>港交所全球发售招股章程2026年10月14日，6157。拟发4476万H股、3.92—5.07港元，预计10月21日定价、23日上市。231艘船，2025水上游船1.182亿元（83.7%）、观光车1768万（12.5%）、景区管理517万（3.7%）、其他15万。蜀冈—瘦西湖游船独家许可至2035年9月9日，观光车至2042年7月31日，古运河另有安排。Frost &amp; Sullivan估计中国270余运营商、前十28.6%船票收入；地方许可难复制。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">1.412亿元</td>
+  <td style="text-align:right">8323万元</td>
+</tr>
+<tr>
+  <td>同比</td>
+  <td style="text-align:right">+26.7%</td>
+  <td style="text-align:right">-1.6%</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">58.2%</td>
+  <td style="text-align:right">63.9%</td>
+</tr>
+<tr>
+  <td>净利</td>
+  <td style="text-align:right">5199万</td>
+  <td style="text-align:right">3677万</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">36.8%</td>
+  <td style="text-align:right">44.2%</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">6682万</td>
+  <td style="text-align:right">4896万</td>
+</tr>
+</tbody>
+</table>
+<p>《大运扬州》2024年10月推出，2025收入2949万（20.9%），2024仅339万；2026H1 1809万、上年1864万，净利同比-5.3%。2025游船毛利57%、观光车76.6%、景区管理21.6%，销售282万、行政919万，另有理财收益。2025固定资产2660万、无形274万，简单FCF3748万（26.5%）；H1 CapEx1947万、FCF2949万，维持/扩张未拆。客户前五5.8%、最大3.7%；供应商前五62.3%、最大28.7%，2024前五84.1%受演艺设备采购影响。2024年10月—2025年10月演出许可/审批缺失，后整改，涉及收入3260万（22.1%同期）。中位净募1.574亿港元：夜游48.4%、新线路10.2%、景区管理7.3%、船设施30.8%、营运3.3%。扬州国资仍有显著影响，需关注关联许可、费用。发行估值7.02—9.08亿港元、PE约11.7—15.1倍。追踪游客、票价、夜游利润和回收期、维持CapEx、2035续期、可分配现金。</p>
+<h2>Zetwerk｜印度制造整合与商品贸易</h2>
+<p>RHP 2026年10月11日，SEBI 10月13日公布，₹143—151，认购10月15—19。2017年成立，26自有厂、26国6979第三方供应商。制造业务协调工业订单；Terra91采购转售大宗商品，以交易主体确认总额收入而非佣金。FY2026制造9375 crore（58.9%，+50%）、贸易6539（41.1%）；2026年4—6月贸易53.8%。行业规模为Redseer估算，竞争为制造商、EPC及客户原供应链。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">11332</td>
+  <td style="text-align:right">15913</td>
+</tr>
+<tr>
+  <td>增长</td>
+  <td style="text-align:right">-8.4%</td>
+  <td style="text-align:right">+40.4%</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">12.06%</td>
+  <td style="text-align:right">12.13%</td>
+</tr>
+<tr>
+  <td>贡献利润率</td>
+  <td style="text-align:right">9.09%</td>
+  <td style="text-align:right">8.17%</td>
+</tr>
+<tr>
+  <td>调整后EBITDA率</td>
+  <td style="text-align:right">2.85%</td>
+  <td style="text-align:right">2.65%</td>
+</tr>
+<tr>
+  <td>持续经营净亏</td>
+  <td style="text-align:right">-215</td>
+  <td style="text-align:right">-964</td>
+</tr>
+<tr>
+  <td>集团净亏</td>
+  <td style="text-align:right">-371</td>
+  <td style="text-align:right">-1606</td>
+</tr>
+</tbody>
+</table>
+<p>调整后EBITDA +421，未调整-354，差775 crore，需核对股权激励等。制造backlog 3月底12370、6月底13062 crore，不能等于收入或回款。CFO FY24 -282、FY25 -386、FY26 -682、2026年4—6月-506；6月底借款1942。前五客户26.9%、前十35.9%，前十供应商占持续经营相关费用38.2%，印度收入82.5%、美国14.3%。新股2830 crore、老股最多1.445亿股（按区间约2067—2182 crore），1300偿母公司借款、860子公司，合计2160（76.3%），偿债与余额口径需核实。创始人Acharya 7.51%、Ramakkrushnan 8.35%完全摊薄，Peak XV、Accel、Greenoaks等机构。上限隐含估值约2.6万crore、P/S 1.6倍（粗估，需最终股本），贸易总额收入使P/S失真。追踪制造/贸易增长、贡献利润、调整差额、应收库存合同资产、订单回款、降债和CFO。</p>
+<h2>横向结论</h2>
+<p>瘦西湖高现金回报但受地域与特许权期限限制；Zetwerk有订单和供应商网络却未证明规模经济。比较增长可复制性与新增资本的现金回报。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&amp;sid=3&amp;smid=10&amp;ssid=15" target="_blank" rel="noopener noreferrer">SEBI招股文件入口</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-10-12" data-date="2026-10-12" data-title="MiniMed × Runwal Enterprises"><header class="report-header"><time datetime="2026-10-12">2026-10-12</time><h1>MiniMed × Runwal Enterprises</h1></header><div class="report-body"><h2>MiniMed Group（MMED）｜美国医疗器械</h2>
+<p>原始文件：SEC Form 424B3，2026年10月5日；配套FY2026 10-K。2026年3月以20美元上市，本次为Medtronic换股剥离，不是新IPO。自动胰岛素输注系统包括泵、连续血糖监测（CGM）、输注管路和控制算法。FY2026泵5.46亿美元（17.6%）、CGM 15.53亿（50.1%）、其他耗材9.56亿（30.8%）、其他0.46亿；耗材持续需求约81%，并非锁定订阅。竞争Insulet、Tandem、Dexcom、Beta Bionics，疗效、舒适度、可靠性、价格及保险报销，跨研究比较需审慎。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入（亿美元）</td>
+  <td style="text-align:right">27.15</td>
+  <td style="text-align:right">31.02</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">56.3%</td>
+  <td style="text-align:right">54.2%</td>
+</tr>
+<tr>
+  <td>净利润（亿美元）</td>
+  <td style="text-align:right">-1.98</td>
+  <td style="text-align:right">-3.17</td>
+</tr>
+<tr>
+  <td>调整后EBITDA（亿美元）</td>
+  <td style="text-align:right">2.53</td>
+  <td style="text-align:right">2.02</td>
+</tr>
+<tr>
+  <td>CFO（亿美元）</td>
+  <td style="text-align:right">+1.40</td>
+  <td style="text-align:right">-1.97</td>
+</tr>
+</tbody>
+</table>
+<p>FY2026制造合作终止核销8400万、保修2000万、研发融资最低royalty义务1.57亿；研发4.48亿（14.5%）、销售管理11.83亿（38.1%）、CapEx 2.23亿（7.2%）。简单FCF -4.20亿，分拆应收应付变化负面3.18亿，不能直接作常态。FY2027 Q1至7月31日收入8.43亿（+16.6%，额外一周贡献4—6个百分点）、调整后EBITDA 8300万、CFO -4900万。无单一客户超10%收入或应收；输注管路唯一供应商Unomedical于2026年1月8日收到FDA警告信，质量体系、检测、投诉及不良事件报告问题。3月IPO 2800万股净募5.38亿，2.29亿给Medtronic、保留3.09亿；10月7日最终换股比例1:4.5939，原定10月9日结束，原报告未核实最终接纳。10月9日价19.71美元，约2.81亿股、市值55.4亿、P/S 1.79倍，PE不适用。追踪CGM毛利良率、患者净增、配套使用率、销售管理率、供应商整改、Blackstone相关支付及正常化FCF。</p>
+<h2>Runwal Enterprises｜印度房地产开发</h2>
+<p>SEBI最终招股书日期2026年9月29日，10月1日公布。孟买住宅商业开发，获取土地权益、建设、预售、回款和交付确认。2026年3月19已完成、28开发中、33规划中，开发面积8837万平方英尺，86.3%仍开发或规划。FY2026收入1798.95 crore、签约2353.51、回款1854.61，销量2182套（上年1700），均价每平方英尺11754→11366卢比。土地成本、位置、审批、交付与融资是竞争基础；行业预测不等同公司未来利润。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">1007.77</td>
+  <td style="text-align:right">1798.95</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">35.90%</td>
+  <td style="text-align:right">33.48%</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">17.87%</td>
+  <td style="text-align:right">19.44%</td>
+</tr>
+<tr>
+  <td>净利</td>
+  <td style="text-align:right">55.65</td>
+  <td style="text-align:right">185.76</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-198.14</td>
+  <td style="text-align:right">-180.71</td>
+</tr>
+</tbody>
+</table>
+<p>FY2024收入2408.87、CFO -549.48，收入受交付波动。调整后EBITDA率32.92%加回部分经营成本中融资及折旧。FY2026投资现金流-213.23、融资流入约496，经营投资合计-394；总借款2909.13、净债务2778.11、净债务权益3.29倍。客户以住宅买家为主；孟买66.65%项目，7072未售单位、755万平方英尺，前五供应商未核实。IPO 305卢比、500 crore全新股，净442.12：母公司偿债100、子公司225、未来项目及一般117.12。创始人71.9%、其他发起人12.7%；审计师曾认定某些关联交易不利相关实体，未决诉讼涉及约1366 crore不是确定损失。发行后约1.478亿股，市值4508 crore、P/S 2.51倍、PE24.3倍。追踪预售转化、回款/建设匹配、债务、库存、土地成本、项目ROIC及关联交易。</p>
+<h2>横向结论</h2>
+<p>MiniMed持续耗材需求与现金流暂时脱节；Runwal预售与确认利润不能替代现金回款。研究正常化自由现金流和自我融资能力。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2062583/000162828026064932/minimedgroupinc-424b3.htm" target="_blank" rel="noopener noreferrer">MiniMed SEC 424B3</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2062583/000162828026045915/mdt-20260424.htm" target="_blank" rel="noopener noreferrer">MiniMed FY2026 10-K</a></li><li><a href="https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1790851325616.pdf" target="_blank" rel="noopener noreferrer">Runwal官方招股书摘要</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-10-05" data-date="2026-10-05" data-title="Mynt（GCash）× Rays of Belief"><header class="report-header"><time datetime="2026-10-05">2026-10-05</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Mynt（GCash）× Rays of Belief</h1></header><div class="report-body"><h2>Mynt｜菲律宾数字金融</h2>
+<p>Preliminary Prospectus 2026年9月22日，PSE 9月23日发布；10月1日定价₱6.60，10月6—12日发售，计划10月20日挂牌。G-Xchange经营钱包、支付、账单、转账；Fuse Financing经营GLoan、GGives、GCredit；财富管理与保险合作。2026年6月4150万MAU，2025支付GTV ₱17万亿，第三方估算用户为对手4倍。竞争Maya、MariBank等。用户、商户、支付数据、现金网络形成网络效应，下一步依赖交叉销售。2025央行移除博彩入口要求冲击支付收入。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>调整后收入（₱亿）</td>
+  <td style="text-align:right">796.7</td>
+  <td style="text-align:right">432.7</td>
+</tr>
+<tr>
+  <td>净利润（₱亿）</td>
+  <td style="text-align:right">172.3</td>
+  <td style="text-align:right">108.2</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">21.6%</td>
+  <td style="text-align:right">25.0%</td>
+</tr>
+<tr>
+  <td>同比收入增速</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">10.4%</td>
+</tr>
+<tr>
+  <td>同比利润增速</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">7.3%</td>
+</tr>
+</tbody>
+</table>
+<p>2023收入336亿、净利63.8亿，至2025 CAGR分别54%、64.4%。H1上年收入391.9亿、净利100.9亿。支付经济模型交易量×take rate减渠道成本；信贷为贷款收益减资金及信用损失。客户分散，供应依赖银行API、卡组织、清算、约130万现金触点；Q1核心服务可用率99.9%。金融CFO不能按普通企业解释，原报告未核实干净现金流指标。基础发售80.27亿股，新股16.05亿（20%）、老股64.22亿，超额12.04亿全旧股。基础总额529.8亿比索、公司106亿、老股423.8亿；全额609.3亿。新资用于信贷、产品技术AI、流动性。Globe 33.84%、Ant 21.44%、AM50 13.02%、MUFG等战略股东；核心战略股东非主要减持方。发行后668.96亿股、市值4415亿比索，P/S 5.5倍、PE25.6倍。追踪信贷余额/NPL、支付take rate、人均产品数、监管、利润与ROE。</p>
+<h2>Rays of Belief（Mom’s Belief）｜印度儿童康复</h2>
+<p>SEBI最终Prospectus 2026年9月30日公布，9月8日挂牌，₹239。儿童神经发育干预、语言和作业治疗、心理家庭支持。2026年3月136印度中心、57城市、20邦，2025收购美国3中心。行业领先为第三方研究。FY2024/25主要单体，FY2026合并美国，不能把并表当自然增长。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">36.42</td>
+  <td style="text-align:right">81.66</td>
+</tr>
+<tr>
+  <td>EBITDA</td>
+  <td style="text-align:right">3.02</td>
+  <td style="text-align:right">11.91</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">8.3%</td>
+  <td style="text-align:right">14.6%</td>
+</tr>
+<tr>
+  <td>PAT</td>
+  <td style="text-align:right">5.88</td>
+  <td style="text-align:right">4.96</td>
+</tr>
+</tbody>
+</table>
+<p>FY2024收入30.61、EBITDA 1.49、PAT .85。FY2025 PAT含递延税收收益5.53。FY2026美国34.09（41.74%）、向关联方出口服务20.87（25.56%）、印度中心26.17（32.04%）、其他0.53。关联Carving Futures是控股/发起人集团。136家91租赁，通常11个月—3年；340多全职临床人员，员工成本39.45（48%收入）、其他30.31、折旧4.31、财务1.10。CFO -1.94，应收18.09（22.15%收入）。IPO全新股125 crore，学习中心26.88、学校5.54、研究2.45、培训2.05、硬件4.44、印度租金14.45、美国租赁10.13、推广10.21、其余并购一般。发起人68.77%。发行后2.09 crore股、市值约500 crore，P/S 6.1倍、市值/EBITDA 42倍、稀释后PE约101倍。9月28日FY27 Q1收入25.31（+136%）、调整后净利2.79，上年亏0.54；美国12.82、印度12.49。追踪成熟中心、治疗师利用率、回款、关联收入、美国收购ROIC及租约续签。</p>
+<h2>横向结论</h2>
+<p>Mynt已有规模、盈利与用户习惯，但增长降速；Rays需要剥离并购与关联收入、验证现金流和中心回报。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://edge.pse.com.ph/openDiscViewer.do?edge_no=004b878b5975044364d70b69f0a3140b" target="_blank" rel="noopener noreferrer">Mynt PSE招股书公告</a></li><li><a href="https://www.sebi.gov.in/filings/public-issues/sep-2026/rays-of-belief-limited-prospectus_104816.html" target="_blank" rel="noopener noreferrer">Rays SEBI Prospectus</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-09-28" data-date="2026-09-28" data-title="Bamboo Insurance × Karamtara Engineering"><header class="report-header"><time datetime="2026-09-28">2026-09-28</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Bamboo Insurance × Karamtara Engineering</h1></header><div class="report-body"><h2>Bamboo Insurance｜美国住宅保险MGU</h2>
+<p>SEC S-1/A 2026年9月14日，初版8月28日，拟NYSE BMB，3500万股100%老股。原18—20美元区间，9月22日推迟IPO。MGU负责承保定价、分销理赔等，外部保险资本承担风险；7 Program Partners、60再保险公司、28机构投资者，2025外部承担94% quota-share保费风险，最大14%。最大项目自留12.5%→2.5%→0%，单次巨灾最大暴露约200万。资本轻取决外部容量持续供应。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">约2.71亿美元</td>
+  <td style="text-align:right">1.73亿美元</td>
+</tr>
+<tr>
+  <td>管理保费</td>
+  <td style="text-align:right">7.66亿美元</td>
+  <td style="text-align:right">同比+34%</td>
+</tr>
+<tr>
+  <td>调整后EBITDA</td>
+  <td style="text-align:right">1.04亿美元</td>
+  <td style="text-align:right">7700万美元</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">38%</td>
+  <td style="text-align:right">45%</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">收购口径不连续</td>
+  <td style="text-align:right">1400万美元</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">—</td>
+  <td style="text-align:right">5240万美元</td>
+</tr>
+</tbody>
+</table>
+<p>CVC 2025年12月5日收购导致前后继会计口径；H1佣金费用4740万，折旧摊销3760万，MGU收入+50%，有机+51%。2025保单留存87%、保费留存超100%；Sutton在2025年1月—12月4日占佣金78%、gross earned premium 84%，后段75%、50%。加州份额约4%为S&amp;P数据估算；德州2025年9月进入，2026年6月1600万保费、6000保单。五年损失率平均低行业32个百分点，不证明全由AI造成，巨灾尾部风险。债务5.48亿，H1利息1600万，IPO不为公司注资。Up-C与TRA：85%特定税益支付老股东，假设19美元估算税益4.33亿、老股东3.68亿、立即终止付款2.52亿；CVC及White Mountains关联约61%投票，Continuing Equity Owners 16%。原上限摊薄估值32.4亿、TTM收入3.21亿约10倍P/S，尚未完成价格发现；CVC收购估值17.5亿。追踪Sutton、跨周期损失率、德州、自留、净债务、TRA、重启定价。</p>
+<h2>Karamtara Engineering｜印度新能源基础设施制造</h2>
+<p>SEBI最终Prospectus 2026年9月24日公布，9月17日挂牌，₹254。1996年成立，太阳能支架、tracker、输电塔、风电、紧固件等，13厂（印度12、意大利1），88.92万吨产能、27.68万吨镀锌。行业排名为委托研究。钢材采购→加工→OEM/EPC/IPP项目交付。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2024</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">2425</td>
+  <td style="text-align:right">4312</td>
+</tr>
+<tr>
+  <td>EBITDA</td>
+  <td style="text-align:right">263</td>
+  <td style="text-align:right">498</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">10.8%</td>
+  <td style="text-align:right">11.6%</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">103</td>
+  <td style="text-align:right">229</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">4.2%</td>
+  <td style="text-align:right">5.3%</td>
+</tr>
+</tbody>
+</table>
+<p>FY2025收入3158、EBITDA 347、净利139。FY2026材料2574（59.6%）、员工204（4.7%）、财务141（3.3%）、折旧51（1.2%）、其他1090（25.3%），无可比标准毛利。太阳能78.99%，出口40.52%，美国34.48%；产能利用率67.9%→59.1%。最大客户8%、前五31.4%、前十48.6%，前十供应商89.7%，自制原料23.7%。FY2026 CFO 675 crore（上年103）、CapEx 926，简单FCF -251；借款556→1030。IPO 875 crore：新股675、OFS 200、600偿债/acceptances。发起人92.1%→82%。发行后3.218亿股、市值8174 crore、PE 35.7倍。追踪产能利用率、ROCE、CFO、太阳能依赖、风电/BESS利润、钢价、美国贸易政策、降债和增量ROIC。</p>
+<h2>横向结论</h2>
+<p>Bamboo把承保风险移交外部资本，却有PE杠杆和TRA；Karamtara高资本开支但IPO主要帮助偿债。必须区分经营质量与发行结构。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2125355/000162828026061664/bambooinsuranceservicesinc.htm" target="_blank" rel="noopener noreferrer">Bamboo SEC S-1/A</a></li><li><a href="https://www.sebi.gov.in/filings/public-issues/sep-2026/karamtara-engineering-limited-prospectus_104682.html" target="_blank" rel="noopener noreferrer">Karamtara SEBI Prospectus</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-09-21" data-date="2026-09-21" data-title="ADARx Pharmaceuticals × CGL Logistics"><header class="report-header"><time datetime="2026-09-21">2026-09-21</time><span class="estimated">按周序推算，原报告未标日期</span><h1>ADARx Pharmaceuticals × CGL Logistics</h1></header><div class="report-body"><h2>ADARx｜美国RNA药物研发</h2>
+<p>SEC S-1/A，2026年9月14日，ADRX，发行价格股数未定。AbbVie拟IPO同价私募4.9%股份，上限1亿美元。siRNA药物：onvuzosiran（HAE，Phase 3）、agazisiran（Phase 2）、ADX-626（Phase 1），肥胖及神经项目临床前。无获批产品。AbbVie 2025前付款3.35亿美元，潜在期权3.85亿、里程碑74.5亿、分级提成高个位数至中双位数；后两类不等于应收。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>协作收入（万美元）</td>
+  <td style="text-align:right">344.9</td>
+  <td style="text-align:right">288.6</td>
+</tr>
+<tr>
+  <td>研发（万美元）</td>
+  <td style="text-align:right">7151</td>
+  <td style="text-align:right">4832</td>
+</tr>
+<tr>
+  <td>净亏（万美元）</td>
+  <td style="text-align:right">7309</td>
+  <td style="text-align:right">4843</td>
+</tr>
+<tr>
+  <td>CFO（万美元）</td>
+  <td style="text-align:right">+26200</td>
+  <td style="text-align:right">-4990</td>
+</tr>
+</tbody>
+</table>
+<p>2025预付中3.32亿递延收入；2026年6月底现金及短期投资4.273亿，研发半年同比2997万→4832万，管理费用1150万。HAE已有六种获批预防疗法（TAKHZYRO、ORLADEYO、ANDEMBRY、DAWNZERA等），给药3或6个月一次是待验证目标，早期HAE cohort仅3人，Phase 3结果预计2027年底。AbbVie为主要合作方，CRO/CDMO采购占比未量化。募资用于上述临床及ADX-077、ADX-199，具体金额未定。IPO前OrbiMed 30.8%、LAV 15.7%、CEO Zhen Li 14.4%、SR One 11.1%、BCLS 6.8%，高管董事合计66.6%；与Bain关联Tenacia大中华区临床预算770万。估值用净现金与风险调整管线价值，避免把里程碑上限当价值；若估算股权价值需区分净现金与企业价值，避免重复扣研发支出。追踪Phase 3、Phase 2、AbbVie期权、临床烧钱及发行后净现金。</p>
+<h2>CGL Logistics｜香港/中国跨境货代</h2>
+<p>SEC F-1/A，2026年9月4日，开曼控股、直接持运营子公司，无VIE；假设4美元，625万股，CGL。无自有船机车、基本无仓库，采购舱位加价转售，海运为主，空运及代理物流。行业约5.3万参与者、前五约12%为第三方估计。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">FY2025</th>
+  <th style="text-align:right">2026H1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入（万美元）</td>
+  <td style="text-align:right">2586</td>
+  <td style="text-align:right">1335</td>
+</tr>
+<tr>
+  <td>同比</td>
+  <td style="text-align:right">-18.7%</td>
+  <td style="text-align:right">-24.6%</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">21.7%</td>
+  <td style="text-align:right">24.3%</td>
+</tr>
+<tr>
+  <td>经营利润（万美元）</td>
+  <td style="text-align:right">69.6</td>
+  <td style="text-align:right">95.6</td>
+</tr>
+<tr>
+  <td>净利润（万美元）</td>
+  <td style="text-align:right">123.2</td>
+  <td style="text-align:right">103.5</td>
+</tr>
+<tr>
+  <td>CFO（万美元）</td>
+  <td style="text-align:right">250.5</td>
+  <td style="text-align:right">50</td>
+</tr>
+</tbody>
+</table>
+<p>2026H1海运收入1409万→898万，低毛利客户流失推动毛利率。2024收入3181万、净利润210万。2026H1约2385客户、前五18.9%、最大8.7%，最大vendor成本15%，通常逐单无长期合同。2026年3月毛应收549万、坏账准备142万（26%）、净应收占资产38%，客户账期30—90天、供应商30—60天。H1 CFO上年314.3万、期末现金224万。IPO假设毛募2500万，净额用途：办公室735万、CSA舱位105万、电商147万、仓储273万、IT 210万、营运630万。Byron Lee通过Fook Star 100%→70.59%。假设发行后2125万股，市值8500万、P/S 3.3倍、PE 69倍、备考每股净有形资产1.05美元，发行价4美元。追踪收入止跌、毛利、坏账、CFO、募资投入回报、关联交易。跨境监管和资金汇出亦为风险。</p>
+<h2>横向结论</h2>
+<p>无收入的研发企业可能拥有未来临床资产价值；已盈利的货代也可能因回款、竞争和高估值缺乏吸引力。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1802369/000119312526390724/d903461ds1a.htm" target="_blank" rel="noopener noreferrer">ADARx SEC S-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1934387/000149315226041504/formf-1a.htm" target="_blank" rel="noopener noreferrer">CGL SEC F-1/A</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-09-14" data-date="2026-09-14" data-title="SB Energy × Rentomojo"><header class="report-header"><time datetime="2026-09-14">2026-09-14</time><span class="estimated">按周序推算，原报告未标日期</span><h1>SB Energy × Rentomojo</h1></header><div class="report-body"><h2>SB Energy｜美国电力与AI数据中心</h2>
+<p>SEC S-1 2026年9月1日，9月4日S-1/A附件。拟Nasdaq/Nasdaq Texas，SBE，发行价数量未定。2019年开展太阳能与储能，扩展到土地、电力、并网、机房及冷却长期出租（15—20年），不负责GPU。8.8GW组合中0.8GW-IT在建、8GW PORTS签约或独家谈判尚未开工，无运营数据中心。第一阶段目标2028年，取决审批、融资、燃气、输电、设备和施工。4390亿美元backlog是长期名义合同，不能视为现金或已实现收入。</p>
+<table>
+<thead>
+<tr>
+  <th>2025指标</th>
+  <th style="text-align:right">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">2.135亿美元（-8.1%）</td>
+</tr>
+<tr>
+  <td>经营亏损</td>
+  <td style="text-align:right">-6.416亿美元</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">约-4000万美元</td>
+</tr>
+<tr>
+  <td>投资现金流</td>
+  <td style="text-align:right">-11.95亿美元</td>
+</tr>
+<tr>
+  <td>在建工程投入</td>
+  <td style="text-align:right">10.74亿美元</td>
+</tr>
+</tbody>
+</table>
+<p>营业成本8140万、折旧9410万、管理费用6.80亿（含股权激励）；收入含电价掉期公允价值变化。2026H1收入1.387亿（+66.4%）、净亏32.1亿，主要受非现金股权激励及认股权证重估影响。2025四客户各超10%，最大29%；未来0.8GW主要SoftBank及OpenAI，PORTS单一客户。供应商具体占比未量化，变压器、开关、燃机及EPC长交期。SoftBank控股且为客户，品牌许可费合并毛利1%，2025年底关联循环借款7.10亿；OpenAI持低价认股权证，Nvidia资本及信用支持。IPO用于运营、数据中心和能源CapEx，价格未定；媒体500亿美元估值不是发行结果。追踪Cosmos起租、每MW建设成本、PORTS融资、backlog兑现、客户分散、项目债务有限追索。</p>
+<h2>Rentomojo｜印度家具家电租赁</h2>
+<p>RHP 2026年9月3日，SEBI 9月4日备案。29城市、82体验店、20仓库、253825活跃订户。买资产→出租→回收→维修翻新→再出租→出售或报废。第三方市场排名及TAM非审计事实。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2024</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>营业收入</td>
+  <td style="text-align:right">192.7</td>
+  <td style="text-align:right">387.0</td>
+</tr>
+<tr>
+  <td>EBITDA</td>
+  <td style="text-align:right">78.2</td>
+  <td style="text-align:right">163.5</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">39.9%</td>
+  <td style="text-align:right">41.5%</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">22.4</td>
+  <td style="text-align:right">104.3</td>
+</tr>
+<tr>
+  <td>ROE</td>
+  <td style="text-align:right">27.7%</td>
+  <td style="text-align:right">43.5%</td>
+</tr>
+<tr>
+  <td>调整后ROCE</td>
+  <td style="text-align:right">31.5%</td>
+  <td style="text-align:right">25.3%</td>
+</tr>
+<tr>
+  <td>资产利用率</td>
+  <td style="text-align:right">86.4%</td>
+  <td style="text-align:right">83.3%</td>
+</tr>
+</tbody>
+</table>
+<p>FY2025收入266、EBITDA 118.4、率43.6%、净利43.1、ROE 26.7%、ROCE 25.1%、利用率82.8%。FY2026 CFO 172.9、投资现金流-158.3 crore，后者不是全部维持性CapEx。客户分散，前五资产供应商约占相关开支12%（原报告引用衍生资料）；头部城市集中、闲置资产仍折旧。市场估计2025 ₹6952亿到2030 ₹1.17万亿，不能当收入预测。IPO 1255.6 crore，新股150、OFS 1105.6（88%），70偿债、42.5仓库体验店租金、余一般；2026年6月借款258.3 crore。创始CEO Geetansh Bamania上市前完全摊薄约14.7%，参与少量出售。价区384—404卢比，上限估值约4000 crore、PE 38—40倍。追踪订户、利用率、资产生命周期累计租金、维修物流、报废年限残值、维持性CapEx后FCF及ROCE。</p>
+<h2>横向结论</h2>
+<p>SB Energy的订单需先建成才能兑现；Rentomojo的订阅需先买资产才能兑现。应分别看项目资本回报与单件资产生命周期回报。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2133037/000162828026059639/0001628280-26-059639-index.htm" target="_blank" rel="noopener noreferrer">SB Energy SEC申报记录</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-09-07" data-date="2026-09-07" data-title="Oura × SHEIN"><header class="report-header"><time datetime="2026-09-07">2026-09-07</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Oura × SHEIN</h1></header><div class="report-body"><h2>Oura｜智能戒指与健康订阅</h2>
+<p>SEC Form S-1，2026年9月3日。2013年芬兰起家，2026年3月重组为Delaware母公司，发行数量价格未定，含老股出售。9M FY2026收入12.145亿美元（+74%），硬件9.740亿、会员2.405亿，80%/20%；净利6077万、毛利55%、付费会员500万、12个月留存85%。历史激活后94%以上转会员，价格5.99美元/月或69.99美元/年，会员毛利89%、63%新会员年付。付费定义包含宽限期和部分免费期；增长仍依赖硬件。</p>
+<p>2026年6月底DAU/MAU 65%，每日打开App超3.5次；竞争Apple、Samsung、Google/Fitbit、Garmin、Whoop等。护城河是长期生理数据、个人基线、习惯和信任，而非戒指形态。9M营销2.579亿（21%）、研发2.068亿（17%）、管理1.263亿（10%），经营率约6%。FY2024/25/9M26毛利65%/52%/55%，受新品制造、保修影响。硬件每枚收入311美元（FY25 326、FY24 332）。两个大客户12%、10%，应收前五26%、17%、15%、12%、12%；外包制造，部分传感器、芯片、电池单一来源。CFO 3.280亿，固定及无形资产6624万，库存释放7990万、递延收入增5060万、应付增4310万。现金3.718亿，债务3.801亿（循环贷款3.75亿，曾用于回购）。IPO资金研发、运营、CapEx、RSU税款等。主要股东FMR、Forerunner、Bedford Ridge、Lifeline；FMR 2025以53.57美元投6.30亿，2026再投1000万。6月27日隐含EV 96.56亿，粗略TTM收入14亿，对应7倍。追踪会员占比、留存、脱离硬件增长、毛利、营销率、下一代制造、正式发行估值。</p>
+<h2>SHEIN｜全球时尚电商</h2>
+<p>港交所全球发售招股章程2026年8月24日，00625。第一方产品销售88.7%、服务11.3%（2026Q1 14.3%），逐步扩展商城、营销、履约。2025收入418.47亿美元，2024为387.48亿。2025收入+8%，2026Q1收入90.52亿（+1.1%）；经营率2024 2.5%、2025 4.1%、Q1 2.9%；净利33.65亿、20.64亿、-0.99亿。</p>
+<p>小单快返初始100—200件，热门款最快约5天补货；2025库存周转36天、未售低个位数、7500多制造商；前五采购占比未确认，环保和供应商收益属于需验证主张。活跃客户2.73亿，年均4单；TTM 2026年3月2.81亿、3.9单。2025美国24.1%、欧洲35.4%、其他40.5%；美国2025年5月取消小额免税带来增长与履约压力，欧洲政策变化同样重要。</p>
+<table>
+<thead>
+<tr>
+  <th>2025费用</th>
+  <th style="text-align:right">占收入</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>销售成本</td>
+  <td style="text-align:right">32.1%</td>
+</tr>
+<tr>
+  <td>履约</td>
+  <td style="text-align:right">45.6%</td>
+</tr>
+<tr>
+  <td>营销</td>
+  <td style="text-align:right">14.8%</td>
+</tr>
+<tr>
+  <td>技术内容</td>
+  <td style="text-align:right">2.1%</td>
+</tr>
+<tr>
+  <td>管理</td>
+  <td style="text-align:right">1.3%</td>
+</tr>
+<tr>
+  <td>经营利润率</td>
+  <td style="text-align:right">4.1%</td>
+</tr>
+</tbody>
+</table>
+<p>反推67.9%毛利不含大量履约费用，不可直接比较。2026Q1履约47.7%、营销15.8%。2025 CFO 28.38亿、Q1 3.92亿（上年10.58亿）；每单履约2023 18.9美元、2025 17.7、TTM Q1 17.9。中位价48.55港元预计净募131.23亿港元：技术40%、营销全球布局40%、供应链治理10%、一般10%。营销率2024 10.7%、2025 14.8%、Q1 15.8%，新增技术人员计划1500—2000。创始人许仰天经济权益30.3%、投票49.9%，A类10票、B类1票。价区47.60—49.50港元对应市值2021—2102亿港元；历史盈利不能代表新关税环境。风险包括劳动合规、知识产权、贸易政策、营销费用。追踪单位履约、营销、库存、关税后正常利润及服务收入占比。</p>
+<h2>横向结论</h2>
+<p>Oura的订阅关系可验证，但硬件仍占主体；SHEIN库存效率可验证，但关税优势并非企业自身控制的护城河。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2133022/000119312526381855/d119865ds1.htm" target="_blank" rel="noopener noreferrer">Oura SEC S-1</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-08-31" data-date="2026-08-31" data-title="Spinnova × ESDS Software Solution"><header class="report-header"><time datetime="2026-08-31">2026-08-31</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Spinnova × ESDS Software Solution</h1></header><div class="report-body"><h2>Spinnova｜芬兰新材料技术</h2>
+<p>SEC Form F-1，2026年8月27日，已在芬兰First North上市，拟美国ADS，SPNV，股数价格未定，初步募资目标1500万美元/1300万欧元。机械法纤维技术使用木浆、废纺织品、农业和皮革废料；目标由纤维销售转技术工程、授权及royalty。未来经济模型尚未验证。</p>
+<table>
+<thead>
+<tr>
+  <th>2025指标</th>
+  <th style="text-align:right">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">34.4万欧元（-54.8%）</td>
+</tr>
+<tr>
+  <td>经营亏损</td>
+  <td style="text-align:right">2379万欧元</td>
+</tr>
+<tr>
+  <td>净亏损</td>
+  <td style="text-align:right">4069万欧元</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-1188万欧元</td>
+</tr>
+<tr>
+  <td>现金及短期投资</td>
+  <td style="text-align:right">4440万欧元</td>
+</tr>
+</tbody>
+</table>
+<p>收入81%来自ECCO合资Respin技术服务；成本8.8万，毛利不代表工业经济性。Adidas、H&amp;M、Puma等品牌试用不代表重大商业合同。竞争包括TreeToTextile、Infinited Fiber、Evrnu、Ambercycle、Lenzing、Indorama、Unifi、ANDRITZ。验证每公斤售价减原料、能源、人工、维护、折旧及资本成本。Woodspin与Suzano合资，累计投入2805万欧元，2025减值1843万；以1欧元收购Suzano 50%股权，后者注资460万后退出JV。Eteläportti示范厂需重新证明工业化。募资用于示范厂爬坡、商业化、营运；Suzano 18.75%、Besodos 7.74%、Maki.vc 6.77%、Beata Domus 6.40%、CEO 5.31%，约5232万股。8月28日芬兰价0.472欧元，对应市值2469万、EV约653万（历史报告估算）。烧钱及负债使低于现金的市值不等同低估。追踪连续运行、每公斤成本、非关联收入、首个第三方工业授权、royalty和客户承担资本比例。</p>
+<h2>ESDS Software Solution｜印度云计算</h2>
+<p>RHP董事会2026年8月24日批准，发行区间₹408—429，₹720 crore全新股，BSE/NSE。IaaS 43.88%、Managed Services 41.21%、SaaS 14.91%；管理服务占比由约21%升至41%。</p>
+<table>
+<thead>
+<tr>
+  <th>₹ crore</th>
+  <th style="text-align:right">FY2024</th>
+  <th style="text-align:right">FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">286.52</td>
+  <td style="text-align:right">472.21</td>
+</tr>
+<tr>
+  <td>EBITDA</td>
+  <td style="text-align:right">101.88</td>
+  <td style="text-align:right">234.23</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">35.56%</td>
+  <td style="text-align:right">49.60%</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">13.61</td>
+  <td style="text-align:right">120.82</td>
+</tr>
+<tr>
+  <td>借款</td>
+  <td style="text-align:right">149.04</td>
+  <td style="text-align:right">42.92</td>
+</tr>
+</tbody>
+</table>
+<p>FY2025收入361.34、EBITDA 154.89、率42.86%、净利55.61、借款62.71。FY2026最大客户15.93%、前十45.36%、政府27.37%，应收周期79天，未开票收入63.39 crore（13.42%）。前十供应商占其他费用及固定资产新增52.28%。CFO高达1367.7 crore，但其他流动负债从14.5增至1195.7 crore，现金1253.4 crore，巨额预收对应履约义务，不能视为自由现金。</p>
+<p>交叉核对SharonAI SEC 8-K：SharonAI为服务方，ESDS为客户，采购8208颗B300 GPU及17.83PB存储、60个月，合同价值12.5亿美元，并需1.4亿美元信用证或银行担保。这不是ESDS已获得的12.5亿美元销售收入；下游容量锁定、售价和利用率需核实。预付款与GPU合同的逐笔对应尚不明确。IPO 576 crore用于云设备及数据中心（80%）。发起人及家族46.06%发行前；Mukul Agrawal 6.99%、Ashish Kacholia 2.39%、Anchorage 1.32%。上限市值5028 crore，历史PE 41.6倍。追踪预收客户与退款条款、GPU签约比例、利用率、采购销售价差、增量ROIC及正常EBITDA率。</p>
+<h2>横向结论</h2>
+<p>Spinnova希望由客户承担建厂成本；ESDS却必须承担设备与长期算力采购义务。真正的资本强度取决于谁先出钱、谁承担闲置风险。</p>
+</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.bseindia.com/downloads/ipo/330873/IPO%20Open/RedHerringProspectusESDSIPO_20260826202141.pdf" target="_blank" rel="noopener noreferrer">ESDS RHP（BSE）</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-08-24" data-date="2026-08-24" data-title="Jersey Mike’s × 北京君正"><header class="report-header"><time datetime="2026-08-24">2026-08-24</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Jersey Mike’s × 北京君正</h1></header><div class="report-body"><h2>Jersey Mike’s｜美国加盟餐饮</h2>
+<p>SEC 424B4，招股书2026年7月29日、7月31日申报，23美元，JMKE。4347.8万股中1378.3万新股、2969.6万老股（68%）。2025系统销售42.17亿美元，同店+3.2%，3256店、净开店+8.5%，数字渠道42%，AUV约136万。2026Q1同店+1.7%、3300店；2023—2025同店8.4%、2%、3.2%。约99%加盟，标准royalty 6.5%及广告费5%；供应商计划、技术费、加盟费、礼品卡收入。630余加盟业主，最大91店约3%；加盟店42%现金回报为自行报告，未独立验证。1600多家开发储备、1250多签约、90%以上现有加盟商；7500家美国、15000家全球为管理层空间估算。</p>
+<p>2025备考收入7.24亿美元，广告费2.03亿、直营3800万；广告收入对应支出。调整后EBITDA减CapEx约3.28亿，转换率97%，调整后EBITDA率47%，但2025实际CFO -2.10亿，含Blackstone收购交易员工奖金4.11亿和Area Director回购；2026Q1 CFO +8600万。IPO净募3.01亿、2.95亿偿债；旧股股东得6.49亿。债务21.22亿降至18.27亿。Blackstone控制，IPO投资者投票权13.7%，老股东86.3%；Up-C结构，上市公司持运营主体约73.3%经济权益。TRA将某些税收收益90%支付旧股东，假设全部units兑换或确认约20.84亿长期TRA负债（非当前现金债务）。</p>
+<p>发行价23美元、完全兑换约3.176亿股，股权价值73.1亿、EV约89亿（扣现金2.32亿），2025组合调整后EBITDA约3.4亿，对应26倍。追踪同店、开发储备落地、降债、正常CFO和TRA。经营模式质量较高，但IPO结构与估值需区分。</p>
+<h2>北京君正｜A股＋香港H股</h2>
+<p>港交所招股章程2026年8月17日，3223，3128.73万H股，最高102.80港元，计划8月25日上市。Fabless芯片设计，18家晶圆厂、28家封测伙伴，存储、计算、模拟芯片。2025汽车33.5%、工业医疗23.6%、消费35.1%；计算收入12.93亿元（27.3%）。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">2025</th>
+  <th style="text-align:right">2026Q1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入（亿元）</td>
+  <td style="text-align:right">47.41</td>
+  <td style="text-align:right">15.60</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">32.8%</td>
+  <td style="text-align:right">42.6%</td>
+</tr>
+<tr>
+  <td>净利润（亿元）</td>
+  <td style="text-align:right">3.75</td>
+  <td style="text-align:right">3.20</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">7.9%</td>
+  <td style="text-align:right">20.5%</td>
+</tr>
+<tr>
+  <td>CFO（亿元）</td>
+  <td style="text-align:right">6.23</td>
+  <td style="text-align:right">2.17</td>
+</tr>
+<tr>
+  <td>存货周转天数</td>
+  <td style="text-align:right">323</td>
+  <td style="text-align:right">297</td>
+</tr>
+</tbody>
+</table>
+<p>2025收入+12.5%、利润+3.1%；2026Q1收入+47.1%、利润+334.6%，需求及ASP提升。2026H1预计归母不少于10.786亿，为管理层预计；不能简单年化周期利润。历史毛利35.5%、35%、32.8%。2025前五客户50.7%、最大17.1%；Q1 50.3%、15.6%。前五供应商45.1%、最大13.9%；Q1 41.6%、12.3%。部分产能预留和take-or-pay。2025年底现金40.87亿；库存周转2023年294天、2024年338天，2025库存增2.884亿，Q1应收票据增1.716亿。</p>
+<p>最高价预计净募31.41亿港元：研发50%（存储35%、计算10%、模拟5%）、并购25%、销售15%、营运10%。一致行动股东11.34%投票权、无绝对控股，总股本约5.150亿，H股约6.1%；基石认购1462.45万（46.74%全球发售）。文件给出H股市值32.16亿港元、A+H结合市值753.08亿港元；不能用上限乘全部A股代替。估值看中周期ASP、销量和正常毛利，不把涨价利润当常态。追踪价格回落时利润、库存、研发回报、客户供应商集中。</p>
+<h2>横向结论</h2>
+<p>加盟模式把门店资本交给加盟商，但债务与TRA仍归股东；Fabless把制造外包，但库存与产能承诺仍存在。轻资产不能只看固定资产。</p>
+</div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文。此期对话内来源标记未包含可恢复的直接URL，故不提供未经确认的链接。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-08-17" data-date="2026-08-17" data-title="Applied Aerospace &amp; Defense × Big Caring Group"><header class="report-header"><time datetime="2026-08-17">2026-08-17</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Applied Aerospace &amp; Defense × Big Caring Group</h1></header><div class="report-body"><h2>Applied Aerospace &amp; Defense（AADX）｜美国航空航天制造</h2>
+<p>原始文件：SEC 424B4，2026年6月4日，20美元/股，发行3250万股，发行后约1.707亿股，Greenbriar关联方约81%。为军机、航天、导弹、C5ISR系统提供结构件、复合材料、精密制造与子系统。2025收入构成国防航空66%、航天23%、C5ISR/精确打击11%；11个基地、1542人（1189生产相关）。约86%备考收入来自sole/single-source位置，有认证壁垒但不等同永久定价权。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">2024</th>
+  <th style="text-align:right">2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入（亿美元）</td>
+  <td style="text-align:right">4.00</td>
+  <td style="text-align:right">4.99</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">24.5%</td>
+  <td style="text-align:right">27.9%</td>
+</tr>
+<tr>
+  <td>GAAP净利润（万美元）</td>
+  <td style="text-align:right">-3477</td>
+  <td style="text-align:right">-1702</td>
+</tr>
+<tr>
+  <td>调整后EBITDA（万美元）</td>
+  <td style="text-align:right">8401</td>
+  <td style="text-align:right">11790</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">21.0%</td>
+  <td style="text-align:right">23.6%</td>
+</tr>
+<tr>
+  <td>CFO（万美元）</td>
+  <td style="text-align:right">465</td>
+  <td style="text-align:right">-2894</td>
+</tr>
+</tbody>
+</table>
+<p>2026Q1收入1.344亿（+21%）、毛利25%（原27.8%）、CFO -7203万，库存和合同资产、IPO并购费用增加；预计2026 CapEx 5000万。2025增量收入9900万中3910万来自收购。2026年3月CBI对价3.776亿，商誉2.371亿、无形资产1.681亿（客户关系1.571亿）；备考收入6.043亿、调整后EBITDA 1.419亿。前三大客户31%、18%、10%，应收占31%、10%、19%；部分组件有限或单一来源。2026年3月底backlog 10.60亿，概率加权pipeline 38亿，合同可取消且部分无最低采购。IPO净筹6.043亿，5610万偿循环贷款、5.482亿偿定期贷款；后者9.717亿降至4.235亿。发行市值34.15亿，估算EV 38.2亿，备考EV/Sales 6.3倍、EV/EBITDA 26.9倍。追踪CFO、库存合同资产、客户集中、订单转化、商誉、调整后利润与FCF、降债利息。</p>
+<h2>Big Caring Group｜马来西亚连锁药房</h2>
+<p>原始文件：Exposure Prospectus，2026年4月2日公开、7月28日更新。拟售18.824亿股（25.5%），新股5.905亿（8%）、老股12.918亿（17.5%）。旗下BIG、CARiNG、Wellings等，2026年2月626家店，马来半岛552、东马74。第三方估算2024年全市场22.6%、有组织连锁42.1%。2025年96.2%零售、99.7%马来西亚；医疗健康平台仍属发展方向。</p>
+<table>
+<thead>
+<tr>
+  <th>指标</th>
+  <th style="text-align:right">FY2024</th>
+  <th style="text-align:right">FY2025</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入（RM亿）</td>
+  <td style="text-align:right">21.71</td>
+  <td style="text-align:right">34.12</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">21.4%</td>
+  <td style="text-align:right">24.8%</td>
+</tr>
+<tr>
+  <td>EBITDA率</td>
+  <td style="text-align:right">9.0%</td>
+  <td style="text-align:right">11.2%</td>
+</tr>
+<tr>
+  <td>归母利润（RM万）</td>
+  <td style="text-align:right">3722</td>
+  <td style="text-align:right">12230</td>
+</tr>
+<tr>
+  <td>CFO（RM亿）</td>
+  <td style="text-align:right">1.404</td>
+  <td style="text-align:right">3.509</td>
+</tr>
+<tr>
+  <td>gearing</td>
+  <td style="text-align:right">3.0倍</td>
+  <td style="text-align:right">3.1倍</td>
+</tr>
+</tbody>
+</table>
+<p>FY2023收入11.11亿、毛利20.9%、EBITDA率9.6%、归母3702万、CFO 3600万、gearing 2.1倍。FY2025增长57.1%，CARiNG全年并表增加9.598亿；同店BIG 8.8%、CARiNG 10.3%、整体9.6%。返利列报2025年7月统一冲减成本，历史毛利不完全可比；total income margin三年26.4%、26.4%、28.8%。无单一客户超5%；Zuellig 36.9%、DKSH 18.8%采购。库存增加1.610亿、应付款增1.424亿，投资现金流-4.358亿。新店一年内EBITDA平衡、2—3年回本为公司经验值，需cohort验证。IPO新股资金偿债、配送中心、费用；2026年1月底借款约RM13亿、成本约5.2%。上市后UPSB 34.4%、Creador关联IPSB 19.3%（超额配售后16.3%）。价格未定；FY2025归母1.223亿、发行后73.818亿股，EPS约1.66 sen，PE=发行价/RM0.0166。追踪同店、回本、返利口径、库存应付、净债务、配送中心ROIC及最终价格。</p>
+<h2>横向结论</h2>
+<p>AADX增长消耗现金；BCG增长大量来自并表。收入扩张必须对应股东增量现金回报。</p>
+</div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文。此期对话内来源标记未包含可恢复的直接URL，故不提供未经确认的链接。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-08-10" data-date="2026-08-10" data-title="Reformation × All-Link Air &amp; Sea"><header class="report-header"><time datetime="2026-08-10">2026-08-10</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Reformation × All-Link Air &amp; Sea</h1></header><div class="report-body"><h2>Reformation｜美国女性服装品牌</h2>
+<p>原始文件：SEC Form 424B4，2026年7月30日；发行价15美元。2009年洛杉矶起家，中高价女装，2025年约90%收入来自DTC（官网及自营店），近70%的DTC收入来自老客户。全价销售约占80%；双渠道消费者年均购买4.8次、收入是单渠道客户3.1倍，但有选择偏差。核心验证是复购、全价销售、获客成本，而非“可持续时尚”叙事。</p>
+<table>
+<thead>
+<tr>
+  <th>2025指标</th>
+  <th style="text-align:right">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">5.071亿美元（+15.7%）</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">60.2%</td>
+</tr>
+<tr>
+  <td>经营利润</td>
+  <td style="text-align:right">2880万美元（5.7%）</td>
+</tr>
+<tr>
+  <td>净利润</td>
+  <td style="text-align:right">1260万美元（2.5%）</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">2670万美元</td>
+</tr>
+</tbody>
+</table>
+<p>2024收入4.382亿、利润3300万；历史毛利64%以上，关税造成约360基点影响。2026Q1收入1.123亿（+30.4%），毛利反弹受关税退款影响。约70家门店，国际业务仍小；终端消费者分散，外部生产商集中比例未明确。库存、关税、门店及物流投入影响现金流。2025 CFO同比下降1760万。IPO前新增9200万定期贷款承诺，6月派息约9000万，IPO净募资大部分偿债及购买旧股和期权。Permira上市后约49%，基础发行1406万股（新股948万）。发行估值8.86亿美元，2025 P/S 1.75倍、PE约70倍；用2024利润约27倍。关键是关税冲击后正常利润率、门店同店销售和ROIC、库存周转、Permira减持。市场渗透率估算不是收入预测。</p>
+<h2>All-Link Air &amp; Sea｜新加坡跨境物流</h2>
+<p>原始文件：SGX最终招股书，2026年7月28日，0.53新元/股。空运、海运和陆运货代，东盟、中国、越南、泰国跨境电商与电子产品，不拥有飞机、船舶和仓库。固定资产轻不代表营运资金轻。</p>
+<table>
+<thead>
+<tr>
+  <th>2025指标</th>
+  <th style="text-align:right">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">7410万美元（+3.6%）</td>
+</tr>
+<tr>
+  <td>毛利</td>
+  <td style="text-align:right">890万美元</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">12.0%（2024年14.7%）</td>
+</tr>
+<tr>
+  <td>归母利润</td>
+  <td style="text-align:right">630万美元（-25.4%）</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">-803万美元</td>
+</tr>
+</tbody>
+</table>
+<p>新加坡TikTok货量下降减少450万美元，菲律宾及马来西亚增长抵消部分。TikTok占45.4%、匿名美国科技客户33.6%、所有5%以上大客户84.9%，通常无长期或独家合同。主要供应商87.3%销售成本，最大40.5%，All-Link PRC 31.5%，后者64.8%股权由董事兼控股股东唐颖配偶徐浩持有。2024 CFO 2990万主要来自应付增加3610万；2025逆转。IPO净募1770万新元，约1139万（64%）用于承运人付款及营运资金，100万新办公室、300万并购合资、30万科技。上市后唐颖51.7%、AGX 23.2%、公众25.1%。市值8010万新元，历史PE约9.9倍、P/S 0.84倍。2026—2028拟派不少于归母利润30%，仅为意向。追踪客户分散、毛利恢复、独立于供应商账期的CFO、关联采购占比和定价。</p>
+<h2>横向结论</h2>
+<p>Reformation的核心是品牌、复购和直营渠道；All-Link是客户关系和运力组织。没有工厂、船或仓库，仍可能因为垫付和账期成为资金密集型业务。</p>
+</div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文。此期对话内来源标记未包含可恢复的直接URL，故不提供未经确认的链接。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-08-03" data-date="2026-08-03" data-title="Lime × Foundation Healthcare"><header class="report-header"><time datetime="2026-08-03">2026-08-03</time><span class="estimated">按周序推算，原报告未标日期</span><h1>Lime × Foundation Healthcare</h1></header><div class="report-body"><h2>Lime（Neutron Holdings）｜美国，共享微出行</h2>
+<p>原始文件：SEC Form S-1，2026年5月8日。2017年成立，运营共享电动滑板车和自行车。用户支付解锁费、使用分钟费，或购买LimePass分钟包与LimePrime订阅。2025年即用即付收入72%，通行证和订阅28%（2024年20%）。公司声称其经营国家共享微出行份额27%、美国37%，主要依据活跃用户等数据，不能直接等同交易额份额。壁垒来自城市牌照、车队密度、维修调度、品牌及运营数据；巴黎、马德里、布拉格的政策变化说明牌照风险。</p>
+<table>
+<thead>
+<tr>
+  <th>2025指标</th>
+  <th style="text-align:right">数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">8.87亿美元（+29%）</td>
+</tr>
+<tr>
+  <td>毛利率</td>
+  <td style="text-align:right">39.0%</td>
+</tr>
+<tr>
+  <td>经营利润率</td>
+  <td style="text-align:right">7.9%</td>
+</tr>
+<tr>
+  <td>净亏损</td>
+  <td style="text-align:right">5931万美元</td>
+</tr>
+<tr>
+  <td>调整后EBITDA</td>
+  <td style="text-align:right">2.18亿美元</td>
+</tr>
+<tr>
+  <td>经营现金流</td>
+  <td style="text-align:right">2.15亿美元</td>
+</tr>
+<tr>
+  <td>资本开支</td>
+  <td style="text-align:right">1.11亿美元</td>
+</tr>
+<tr>
+  <td>自由现金流</td>
+  <td style="text-align:right">1.04亿美元（11.7%）</td>
+</tr>
+</tbody>
+</table>
+<p>平均运营车队增加18%、月活增加21%、单车日均骑行增加10%，增长多数来自已有城市。销售及管理费用率19.1%，研发6.1%，运营支持5.8%。经营利润7040万美元，利息2060万美元，其他净费用9900万美元（主要票据公允价值变动、汇兑）。2026Q1自由现金流-7919万美元，受季节性和采购影响。2025年车辆折旧改为直线法，车辆寿命5年、电池4年，当年折旧增加1480万美元；真实经济寿命需验证。2026年3月底现金2.61亿美元，定期贷款1.14亿、2020年票据2.10亿、2021年票据6.83亿美元。IPO价格和股数未定，部分募资偿还高级担保贷款。</p>
+<p>Uber渠道贡献14.3%收入且为5%以上股东，a16z亦持股超过5%；美国、英国、法国收入占32%、22%、10%。最大车辆供应商占比未量化。风险包括许可证、盗损维修、保险、Uber依赖和债务；2025年底人伤索赔准备5240万美元、已和解未付460万美元。691亿美元TAM依赖完全采用假设，120亿美元市场亦假设采用率30%。估值应看EV/经过车辆更新开支调整的FCF。追踪同城增长、单车骑行、车辆寿命和报废率、资本开支率、Uber占比、债务及事故保险。</p>
+<h2>Foundation Healthcare｜新加坡，专科医疗并购</h2>
+<p>原始文件：最终招股书，2026年7月1日，发行价0.76新元。2022年成立；2026年3月底108名专科医生、74家诊所、16专科、4医疗中心。专科医疗收入2.249亿新元（97.3%），其他（手术中心、影像、生殖、技术平台）633万。公司引用市场研究称医生份额4.4%、收入份额7.2%，日间手术市场2025—2030年CAGR 44.5%，需审慎。自2022年收购36家公司60%股权，涉及38家诊所和一家医疗中心；2025收入+16.2%，受并表及新医生影响。医生保留少数权益，集团负责采购、融资、品牌、后台和保险渠道。</p>
+<table>
+<thead>
+<tr>
+  <th>2025指标</th>
+  <th style="text-align:right">实际值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>收入</td>
+  <td style="text-align:right">2.312亿新元</td>
+</tr>
+<tr>
+  <td>税前利润率</td>
+  <td style="text-align:right">22.6%</td>
+</tr>
+<tr>
+  <td>净利率</td>
+  <td style="text-align:right">17.8%</td>
+</tr>
+<tr>
+  <td>归母净利率</td>
+  <td style="text-align:right">6.1%</td>
+</tr>
+<tr>
+  <td>员工薪酬率</td>
+  <td style="text-align:right">42.7%</td>
+</tr>
+<tr>
+  <td>CFO</td>
+  <td style="text-align:right">7462万新元</td>
+</tr>
+</tbody>
+</table>
+<p>耗材8.9%、外包4%、折旧6.1%、财务费用7.7%；净利润4122万，归母1402万，少数股东2719.6万。备考调整后收入2.659亿、净利润5141万、EBITDA 9908万，不能与法定口径混同。收购支出3898万；借款3.02亿（不含租赁），商誉占资产70.6%。客户分散，最大医药分销商占耗材及外包采购20.2%，其他单一供应商低于5%。上市后13.286亿股，SeaTown约30.8%，两位医生创始人约2.3%、2.4%，普通股同权。</p>
+<p>发行及基石净筹2.284亿新元，公司净得9130万；公司1亿毛募资中5500万用于本地收购、3000万海外扩张、630万营运、870万发行费用。0.76新元对应市值10.10亿，备考P/S 3.8倍、调整后PE 19.6倍，上市前实际归母PE约72倍（重组后不可直接比较）。风险：商誉减值、医生离职、高利息、少数股东、保险附加险规则变化、海外牌照及并购纪律。追踪同店增长、医生盈亏平衡期、医疗中心利用率、少数股东利润、净债务与利息覆盖、商誉及海外ROIC。</p>
+<h2>横向结论</h2>
+<p>Lime需要持续更新车队，Foundation需要持续购买诊所。两者的“平台”标签都不能消除资本消耗；真正决定长期价值的是新增资本能否产生稳定且归属于普通股股东的现金流。</p>
+</div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文。此期对话内来源标记未包含可恢复的直接URL，故不提供未经确认的链接。</p></div><a class="back" href="#top">返回顶部 ↑</a></article></div></main>
+<dialog id="editor"><form id="entry"><h2>追加一期报告</h2><label for="date">报告日期</label><input required id="date" type="date"><label for="title">报告标题 / 公司名称</label><input required id="title" type="text"><label for="content">报告正文（粘贴文本，保留换行）</label><textarea required id="content"></textarea><p style="font-size:12px;color:var(--muted)">添加后点击“导出 HTML”保存新版。本页面不会自行覆盖磁盘文件。</p><div class="dialog-buttons"><button type="button" id="cancel">取消</button><button type="submit">添加至档案</button></div></form></dialog>
+<script>
+(()=>{const $=id=>document.getElementById(id);const reports=$('reports');const articles=()=>Array.from(reports.querySelectorAll(':scope > article.report'));const normalize=s=>s.toLocaleLowerCase().trim();function render(){const q=normalize($('search').value);const terms=q.split(/\s+/).filter(Boolean);const toc=$('toc');toc.replaceChildren();let visible=0;let all=articles();for(const a of all){const match=terms.every(t=>normalize(a.textContent).includes(t));a.hidden=!match;const l=document.createElement('a');l.href='#'+a.id;l.hidden=!match;const d=document.createElement('time');d.textContent=a.dataset.date;l.append(d,document.createTextNode(a.dataset.title));toc.append(l);if(match)visible++;}$('status').textContent=`显示 ${visible} / ${all.length} 期`;$('count').textContent=`历史研究档案 · ${all.length} 期 · ${all.length?all[all.length-1].dataset.date:''} 至 ${all.length?all[0].dataset.date:''}`;$('empty').style.display=visible?'none':'block';}
+$('search').addEventListener('input',render);$('clear').onclick=()=>{$('search').value='';render();};$('theme').onclick=()=>{document.documentElement.classList.toggle('night');$('theme').textContent=document.documentElement.classList.contains('night')?'日间模式':'夜间模式';};$('append').onclick=()=>{let d=new Date();$('date').value=[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');$('editor').showModal();};$('cancel').onclick=()=>$('editor').close();$('entry').addEventListener('submit',e=>{e.preventDefault();let date=$('date').value,title=$('title').value.trim(),body=$('content').value.trim();if(!date||!title||!body)return;let a=document.createElement('article');a.className='report';a.dataset.date=date;a.dataset.title=title;a.id='report-'+date;let i=1;while(document.getElementById(a.id))a.id='report-'+date+'-'+i++;let header=document.createElement('header');header.className='report-header';let t=document.createElement('time');t.dateTime=date;t.textContent=date;let h=document.createElement('h1');h.textContent=title;header.append(t,h);let b=document.createElement('div');b.className='report-body pasted';b.textContent=body;let back=document.createElement('a');back.href='#top';back.className='back';back.textContent='返回顶部 ↑';a.append(header,b,back);const next=articles().find(x=>x.dataset.date<date);reports.insertBefore(a,next||null);$('entry').reset();$('editor').close();$('search').value='';render();a.scrollIntoView();});$('save').onclick=()=>{const copy=document.documentElement.cloneNode(true);copy.querySelectorAll('.report[hidden],#toc a[hidden]').forEach(x=>x.removeAttribute('hidden'));const ed=copy.querySelector('#editor');ed.removeAttribute('open');copy.querySelector('#search').removeAttribute('value');const blob=new Blob(['<!DOCTYPE html>\n'+copy.outerHTML],{type:'text/html;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='招股书精读档案.html';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};render();})();
+</script></body></html>
