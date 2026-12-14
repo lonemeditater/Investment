@@ -1537,7 +1537,7 @@ const glossaryData=[["财务基础","营业收入","Revenue、Sales、营收","�
 const byId=id=>document.getElementById(id), section=byId('glossary'), list=byId('glossary-list'), search=byId('glossary-search'), select=byId('glossary-category'), reportRoot=byId('reports');
 const records=glossaryData.map((row,i)=>({id:'term-'+i,category:row[0],name:row[1],aliases:row[2].split('、').map(s=>s.trim()).filter(Boolean),definition:row[3],example:row[4],purpose:row[5],references:new Set()}));
 const lookup=new Map();for(const t of records){for(const s of [t.name,...t.aliases])if(s&&!lookup.has(s))lookup.set(s,t);}
-const escaped=s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\</body></html>');
+const escaped=s=>Array.from(s).map(ch=>('.*+?^$'+'{}()|[]\\').includes(ch)?'\\'+ch:ch).join('');
 const matcher=new RegExp(Array.from(lookup.keys()).sort((a,b)=>b.length-a.length).map(escaped).join('|'),'g');
 const asciiLetter=s=>/[A-Za-z]/.test(s||'');
 const latin=s=>/^[A-Za-z]/.test(s);
