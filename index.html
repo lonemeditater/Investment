@@ -71,248 +71,255 @@ button{min-height:36px}
 .glossary-panel[hidden]{display:none!important}.glossary-panel h2{font-size:23px;margin:0 0 8px}.glossary-panel p{margin:8px 0}.glossary-toolbar{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}.glossary-toolbar input,.glossary-toolbar select{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:10px;font:inherit;font-size:16px;min-width:0;min-height:44px}.glossary-toolbar input{flex:1 1 200px}.glossary-toolbar select{flex:0 1 200px}.glossary-meta{font-size:13px;color:var(--muted)}.glossary-group{font-size:16px;margin:20px 0 8px;color:var(--accent)}.glossary-entry{border:1px solid var(--line);border-radius:7px;margin:8px 0;padding:0 12px;overflow-wrap:anywhere}.glossary-entry summary{cursor:pointer;padding:12px 0;min-height:44px;line-height:1.5;font-weight:600}.glossary-alias{display:block;font-size:12px;font-weight:400;color:var(--muted);padding-left:14px}.glossary-entry p{font-size:14px;line-height:1.75}.glossary-entry p:last-child{margin-bottom:14px}.glossary-reference{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:13px;margin:9px 0 14px}.glossary-reference a{padding:4px 0}.term-mark{display:inline;border:0;border-radius:0;background:transparent;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;font:inherit;min-height:0;padding:0;cursor:pointer;white-space:normal;vertical-align:baseline;line-height:inherit}.term-mark:after{content:'+';font-size:.72em;vertical-align:super;margin-left:1px;text-decoration:none}.term-mark[aria-expanded=true]:after{content:'−'}.term-note{display:block;white-space:normal;font-size:14px;font-weight:400;line-height:1.75;text-align:left;padding:11px 13px;margin:9px 0;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}.term-note[hidden]{display:none!important}.term-note strong{display:block;color:var(--accent);font-size:15px}.term-note span{display:block;margin:4px 0}.term-note .note-example,.term-note .note-purpose{color:var(--muted)}.term-note a{display:inline-block;font-size:13px;margin-top:5px}.archive-state{font-size:12px;color:var(--muted);padding:6px 0}.mobile-bar .mobile-glossary{display:none}.glossary-switch{min-height:40px}.glossary-panel h3{margin-top:20px}
 @media(max-width:800px){.mobile-bar .mobile-glossary{display:inline-block}.mobile-bar #mobile-theme{display:none}.mobile-bar strong{font-size:14px}.mobile-bar button{padding:8px 9px}.glossary-panel{padding:16px 14px}.glossary-toolbar input,.glossary-toolbar select{flex:1 1 100%;width:100%}.glossary-entry p,.term-note{font-size:14px}.term-note{padding:10px 11px}.glossary-entry summary{font-size:15px}}
 @media print{.glossary-panel,.term-note{display:none!important}.term-mark{color:inherit;text-decoration:none}.term-mark:after{content:none}}
-</style></head><body><header class="mobile-bar"><button type="button" id="menu-open" aria-controls="sidebar" aria-expanded="false">目录</button><strong>招股书精读</strong><button type="button" class="search-open" id="search-open" aria-controls="sidebar">搜索</button><button type="button" id="mobile-glossary" class="mobile-glossary" aria-controls="glossary" aria-expanded="false">词典</button><button type="button" id="mobile-theme" aria-label="切换夜间模式">夜间</button></header><button type="button" class="drawer-shade" id="drawer-shade" aria-label="关闭目录" tabindex="-1"></button><aside id="sidebar"><button type="button" class="drawer-close" id="drawer-close" aria-label="关闭目录">关闭</button><h2>招股书精读档案</h2><p>单文件 · 离线阅读 · 全文搜索</p><input id="search" type="search" placeholder="搜索公司、术语、行业…" aria-label="全文搜索"><div id="status"></div><div class="controls"><button id="glossary-open" class="glossary-switch" aria-controls="glossary" aria-expanded="false">专业词典</button><button id="clear">显示全部</button><button id="theme">夜间模式</button><button id="append">追加一期</button><button id="save">导出 HTML</button></div><nav id="toc" aria-label="按日期索引"></nav></aside><main id="top"><section class="hero"><div class="meta" id="count"></div><h1>每周招股书精读</h1><p>商业模式 · 财务质量 · 现金流 · 资本配置 · 估值</p><details><summary>阅读及归档说明</summary><p>可直接使用浏览器的 Ctrl+F / ⌘F 搜索全文，或通过目录中的搜索筛选报告。点击带虚线和 + 的专业词汇可在正文展开解释，独立专业词典可按分类和关键词查阅。正文为当前对话中历史报告的结构化整理版，非逐字聊天导出；保留主要经营数据、核心分析、风险、估值和追踪问题。原报告未明确标注的早期日期按周序推算，已标记。历史数据及原链接未重新联网核验，不能替代原始监管文件。</p><p>更新方式：在线档案通过 GitHub 仓库更新；本页“追加一期”及“导出 HTML”仅用于本地副本，不会写回 GitHub。</p></details></section><section id="glossary" class="glossary-panel" hidden><h2>专业词典 · 从零开始</h2><p>按财务、现金流、估值、商业模式、风险与行业分类积累。每个术语包含白话定义、例子和研究意义；点击条目展开。正文中带虚线和 + 的术语可就地展开解释。</p><div class="glossary-toolbar"><input id="glossary-search" type="search" placeholder="搜索术语、英文缩写或解释" aria-label="搜索专业词典"><select id="glossary-category" aria-label="词典分类"><option value="">全部分类</option></select><button type="button" id="glossary-close">返回报告</button></div><div id="glossary-status" class="glossary-meta" aria-live="polite"></div><div id="glossary-list"></div></section><div id="empty">没有匹配的报告。</div><div id="reports"><article class="report" id="report-2026-12-14" data-date="2026-12-14" data-title="CoreWeave · 宁德时代"><header class="report-header"><time datetime="2026-12-14">2026-12-14</time><h1>CoreWeave · 宁德时代</h1></header><div class="report-body"><p>本期研究重资产企业的资本回报。以下为原推送整理版，数字未重新核验，缺失指标不作补填。</p><h2>CoreWeave｜美国 GPU 云服务</h2><p>原始文件：Form 424B4，2025年3月31日申报；2025年10-K；2026年第三季度10-Q；2026年12月7日补充招股书。由加密货币挖矿转向GPU计算基础设施，面向模型训练和推理，竞争者包括AWS、Azure、Google Cloud、Oracle及专业GPU云。主要采用长期承诺采购（Take-or-pay）及按量付费；签约后融资采购GPU、建设数据中心，再交付算力。优势在专业化部署、集群管理与交付，风险在资金实力和供应链依赖。</p><table><thead><tr><th>亿美元</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>营业收入</td><td>约19</td><td>约51</td></tr><tr><td>净亏损</td><td>8.63</td><td>约12</td></tr><tr><td>净利率</td><td>-45%</td><td>-24%</td></tr><tr><td>剩余履约义务 RPO</td><td>151</td><td>607</td></tr></tbody></table><p>2022、2023收入分别约0.16、2.29亿美元。原报告列示2026年9月末RPO约1323亿美元，收入积压订单约1325亿美元，两者不应混同。52座数据中心，已投入使用电力容量1.7+GW、已签约4.6+GW；正在安排最高约43亿美元定期贷款，非已到账。微软为2023及2024最大客户，2025招股书披露OpenAI最高约115.5亿美元服务协议。上下游均有集中风险，前五大客户和供应商具体比例未核验。</p><p>成本包括折旧、电力、租金、网络维护、人员、利息和股权激励；高EBITDA可能掩盖设备消耗及融资成本。经营现金流、CapEx、毛利率、FCF率和ROIC未完整核验。IPO与后续融资应区分新股、老股、资产及公司层面债务；募资用途比例、多类别股份控制权未核验。估值优先研究EV/EBIT、正常化FCF、DCF及资产经济寿命，而非单看EV/EBITDA。追踪计费利用率、算力价格、经济寿命、客户集中、利息覆盖、资本开支及每股现金流。</p><h3>教学模型（非公司实际数据）</h3><p>设备投资100万元，5年直线折旧、无残值，满负荷年收入50万、利用率80%、现金运营成本12万、70%债务融资、8%利率：收入40万，EBITDA 28万（70%），折旧20万，EBIT 8万，利息5.6万，税前利润2.4万（6%），会计盈亏平衡利用率75.2%。若经济寿命缩为3年，其他不变，税前利润约-10.93万。未计贷款本金、营运资金、税费和追加CapEx。</p><h2>宁德时代｜中国动力及储能电池</h2><p>原始文件：港交所全球发售招股章程，2025年5月12日发布。已有A股上市，本次研究H股国际融资。业务涵盖动力电池、储能、材料及回收等；客户为汽车制造商、储能客户。竞争者包括比亚迪、LG Energy Solution、Panasonic Energy、Samsung SDI、亿纬锂能、国轩高科。壁垒来自技术、工艺、良率、成本、认证及交付，但技术路线变化可能导致现有产能贬值。</p><p>增长取决于电动车销量、单车带电量、储能需求、出货量及单价。成本受锂镍石墨等材料、制造效率、折旧、研发、质量、海外运营影响。大客户议价及多供应商策略、原料价格、产能过剩、贸易政策、召回均为风险。现金流取决于产能利用率、存货应收、资本开支与回款。原报告未完整核验历史收入、毛利率、费用率、现金流、客户供应商集中度、控制权和募资分配比例，不提供数字替代。</p><p>初始全球发售约1.179亿股，最高发售价263港元，对应理论毛融资约310.06亿港元（不含规模调整及超额配售，不等于最终净募资）。关注海外工厂、研发、营运资本与资本配置效率，治理关注控制人、关联交易、股权激励及新增股份稀释。估值需结合PE、ROIC、WACC及新增资本回报。追踪单位售价成本、利用率、周转率、海外工厂回报、资本开支、CFO、ROIC。</p><h3>教学模型（非实际数据）</h3><p>量价：初始收入100、成本75，出货+30%、售价-25%、单位成本-20%，收入97.5、毛利19.5、毛利率20%。产能：设计100、利用80%、单位售价1、变动成本0.65、固定成本20，收入80、经营利润8、盈亏平衡利用率约57.1%。经济利润=(ROIC−WACC)×投入资本；投入1000亿元、ROIC 15%、WACC 8%时为70亿元。</p><h2>芒格式比较与费曼复盘</h2><p>两者都须先投入资本再获得收入；算力企业依赖合同、融资及设备寿命，电池企业依赖出货价格、工艺及产能利用率。RPO不是现金，EBITDA不是股东回报，销量增长不必然增加利润。新增资本回报低于资本成本时，扩张可能破坏价值。关键问题：每新增100元经营资本能带来多少可持续税后经营利润及自由现金流？</p><p>术语：RPO剩余履约义务；Backlog积压订单（公司自定义）；Take-or-pay承诺采购；EBITDA息税折旧摊销前利润；EBIT息税前利润；Maintenance CapEx维持性资本开支；Growth CapEx增长性资本开支；ROIC投入资本回报率；WACC加权平均资本成本；Interest Coverage利息覆盖倍数。</p></div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文；历史推送的直接链接未能恢复。数字未重新核验，部分财务与治理指标原报告未完成核验。</p></div><a class="back" href="#top">返回顶部 ↑</a></article><article class="report" id="report-2026-12-07" data-date="2026-12-07" data-title="Chime · 蜜雪冰城"><header class="report-header"><time datetime="2026-12-07">2026-12-07</time><h1>Chime · 蜜雪冰城</h1></header><div class="report-body"><p>本期研究低价终端服务与产业链变现方式。以下为原推送整理版，数据未重新核验。</p><h2>Chime Financial｜美国金融科技 CHYM</h2><p>原始文件：Form 424B4，2025年6月12日申报；原始S-1及2025年10-K。2012年成立于美国，通过合作银行提供账户、支付、储蓄、短期流动性及信用建设，并非传统银行。竞争对手JPMorgan Chase、Capital One、Cash App、SoFi。主要变现是银行卡支付手续费及平台相关服务；降低直接费用，争取工资入账及日常消费。2025年末950万活跃会员。支付规模与新金融产品推动收入，后者可能增加信用风险。</p><table><thead><tr><th>百万美元</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>支付收入</td><td>1276.6</td><td>1500.6</td></tr><tr><td>平台相关收入</td><td>396.7</td><td>686.2</td></tr><tr><td>总收入</td><td>1673.3</td><td>2186.8</td></tr><tr><td>收入增长</td><td>30.9%</td><td>30.7%</td></tr><tr><td>毛利率</td><td>87.6%</td><td>88.0%</td></tr><tr><td>交易及风险损失率</td><td>13.1%</td><td>18.6%</td></tr><tr><td>会员支持及运营费用率</td><td>17.1%</td><td>20.9%</td></tr><tr><td>销售营销费用率</td><td>31.1%</td><td>29.1%</td></tr><tr><td>技术开发费用率</td><td>18.5%</td><td>42.8%</td></tr></tbody></table><p>2025支付收入占比68.6%，低于2024的76.3%。每100美元收入，扣营业成本剩88，扣风险损失剩69.4，扣会员支持及运营剩48.5，扣营销剩19.4，尚未扣技术与管理费用。毛利率受会计分类影响，不能与SaaS直接比较。上市股权激励也可能影响费用。2025 MyPay相关收入约3.335亿美元，包括表内外应收款安排；需关注垫资、风险损失、融资及现金流。客户个体分散，但合作银行、银行卡网络及监管许可集中风险显著；具体比例未核验。CFO、FCF、ROIC未完整核验。</p><p>IPO每股27美元，含超额配售约3680万股、交易总额9.94亿美元，其中公司新发约3070万股、毛募资约8.29亿美元。老股所得不归公司；具体用途、投票权及摊薄股本待核验。估值教学情景：基于2025收入21.868亿美元，五年CAGR 20%、净利率15%、PE 25倍，则第五年股权价值约204亿美元，未折现、未计稀释，非预测。芒格式风险：为了提高用户变现而扩张信用敞口，使轻资本支付转向重风险消费金融。追踪每会员收入、支付规模、MyPay损失率、获客、CFO及股权稀释。</p><h2>蜜雪冰城｜香港 02097</h2><p>原始文件：全球发售招股章程，2025年2月21日；2025年度业绩公告（2026年3月24日）及年报。主要向加盟商销售物料和设备，加盟商承担租金人工装修，终端饮品营业额并非上市公司收入。竞争古茗、茶百道、霸王茶姬、瑞幸，差异在直营比例、供应链与门店经济。优势来自品牌、集中采购生产和仓储配送，风险为价格战、单店饱和及加盟商回报下降。</p><table><thead><tr><th>人民币亿元</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>收入</td><td>248.29</td><td>335.60</td></tr><tr><td>毛利润</td><td>80.60</td><td>104.52</td></tr><tr><td>净利润</td><td>44.54</td><td>59.27</td></tr><tr><td>毛利率</td><td>32.5%</td><td>31.1%</td></tr><tr><td>净利率</td><td>17.9%</td><td>17.7%</td></tr><tr><td>每股收益（元）</td><td>12.32</td><td>15.65</td></tr><tr><td>商品设备毛利率</td><td>31.2%</td><td>29.9%</td></tr><tr><td>加盟服务毛利率</td><td>80.4%</td><td>82.6%</td></tr></tbody></table><p>2025收入+35.2%，净利润+33.1%；商品设备327.66亿元（97.6%），加盟及相关服务7.94亿元（2.4%）。物料消耗和门店销售是核心，加盟费不是主要收入。原材料（糖奶茶叶水果包装）及物流影响利润，销售管理研发费用率未核验。2023前五大客户1.1%、前五大供应商15.2%、最大供应商3.9%；2024前9个月分别1.0%、18.3%、6.5%。客户虽分散但仍有行业共同风险。上市公司仍承担工厂、物流、食品安全等资本支出；CFO、FCF、ROIC未完整核验。IPO资金关注供应链产能、品牌海外发展，发行股本、用途比例及持股比例待核验；治理关注创始人控制、关联交易、分红和海外回报。</p><h3>教学模型（非实际门店数据）</h3><p>日销300杯、单价7元、变动成本45%、月租8000、人工12000、其他4000，月营业额63000元、简化经营盈余10650元，盈亏平衡日销约208杯；未计折旧、税、装修及店主机会成本。PE情景：2025净利润59.27亿元×25倍=1481.75亿元股权价值，盈利收益率4%，非实时估值。追踪单店采购、闭店、同店销售、加盟回收期、工厂利用率、原材料、海外利润。</p><h2>芒格式比较与费曼复盘</h2><p>Chime从支付和金融服务变现，蜜雪冰城从食品供应链变现。前者风险偏向信用及监管，后者偏向实体供应和加盟商经营。88%与31.1%的毛利率因成本分类不同不能直接比较。新增门店不保证持续利润；加盟模式不意味着集团零资本开支。关注整个商业体系参与者能否获得合理回报。</p><p>术语：Interchange Fee交换手续费；Credit Loss信用损失；Franchise加盟；Same-store Sales同店销售；Unit Economics单位经济模型；Contribution Margin贡献利润；Operating Leverage经营杠杆；Earnings Yield盈利收益率；ROIC投入资本回报率；FCF自由现金流。</p></div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文；历史推送的直接链接未能恢复。未重新核验历史数据，原报告未完整复核现金流、募资、治理及ROIC。</p></div><a class="back" href="#top">返回顶部 ↑</a></article><article class="report" id="report-2026-11-30" data-date="2026-11-30" data-title="Figma"><header class="report-header"><time datetime="2026-11-30">2026-11-30</time><h1>Figma</h1></header><div class="report-body"><h2>Figma｜美国协作设计软件</h2>
-<p>原始文件：Form 424B4，招股书2025年7月30日、SEC申报7月31日；补充2025财年业绩。历史经典文件，本期仅一家公司，原报告未充分核验第二家。2012年成立，浏览器数字设计与团队协作；免费转付费、席位扩张、升级及交叉销售。转换成本来自设计文件、组件库、工作流，协作网络效应主要在组织内部。竞争Adobe、Canva、Sketch、AI原生开发工具；AI可能绕过设计稿，也可能令Figma成为统一协作入口，尚待验证。</p>
-<table>
-<thead>
-<tr>
-  <th>百万美元</th>
-  <th style="text-align:right">2024</th>
-  <th style="text-align:right">2025</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>收入</td>
-  <td style="text-align:right">749.0</td>
-  <td style="text-align:right">1055.8</td>
-</tr>
-<tr>
-  <td>增长率</td>
-  <td style="text-align:right">48.3%</td>
-  <td style="text-align:right">41.0%</td>
-</tr>
-<tr>
-  <td>毛利</td>
-  <td style="text-align:right">661.5</td>
-  <td style="text-align:right">870.3</td>
-</tr>
-<tr>
-  <td>毛利率</td>
-  <td style="text-align:right">88.3%</td>
-  <td style="text-align:right">82.4%</td>
-</tr>
-<tr>
-  <td>研发费用率</td>
-  <td style="text-align:right">100.3%</td>
-  <td style="text-align:right">97.5%</td>
-</tr>
-<tr>
-  <td>销售费用率</td>
-  <td style="text-align:right">63.0%</td>
-  <td style="text-align:right">54.5%</td>
-</tr>
-<tr>
-  <td>管理费用率</td>
-  <td style="text-align:right">42.2%</td>
-  <td style="text-align:right">52.6%</td>
-</tr>
-<tr>
-  <td>GAAP经营利润率</td>
-  <td style="text-align:right">-117.1%</td>
-  <td style="text-align:right">-122.2%</td>
-</tr>
-</tbody>
-</table>
-<p>2023收入504.9M。毛利下降5.9个百分点，需拆AI推理、云、SBC。NRR 2023末122%、2024末134%、2025年3月132%；ARR超过10万美元客户630→963→1031。NRR反映同一客户群续费、增购、降级和流失后的收入变化，不能保证未来。2023净利7.38亿美元、2024亏7.32亿；Adobe终止收购补偿及集中SBC扭曲利润。2024 GAAP经营率-117%、调整后+17%；股权激励虽非即时现金却有稀释成本。</p>
-<table>
-<thead>
-<tr>
-  <th>百万美元</th>
-  <th style="text-align:right">2023</th>
-  <th style="text-align:right">2024</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>CFO</td>
-  <td style="text-align:right">1047.3</td>
-  <td style="text-align:right">-61.7</td>
-</tr>
-<tr>
-  <td>CapEx</td>
-  <td style="text-align:right">6.4</td>
-  <td style="text-align:right">6.5</td>
-</tr>
-<tr>
-  <td>简单FCF</td>
-  <td style="text-align:right">1041.0</td>
-  <td style="text-align:right">-68.2</td>
-</tr>
-<tr>
-  <td>调整后FCF</td>
-  <td style="text-align:right">91.8</td>
-  <td style="text-align:right">181.3</td>
-</tr>
-<tr>
-  <td>调整后FCF率</td>
-  <td style="text-align:right">18.2%</td>
-  <td style="text-align:right">24.2%</td>
-</tr>
-</tbody>
-</table>
-<p>2024 CapEx占收入0.87%，但研发、AI及获客仍属经营投入。前五客户/云采购比例未完整核实；云基础设施、模型供应商、人才是关键依赖。IPO 33美元，公司新发约1247万股，毛4.12亿美元；净资拟偿还RSU结算税款相关循环借款约3.305亿。多类别普通股，公众经济权与投票权分离。需追踪创始人投票、SBC、解禁与摊薄股数。</p>
-<p>估值不宜直接使用历史PE。原报告提供两个可交互模型，下面保留其计算逻辑。假设2025年收入10.55788亿美元、未来5年增长25%、第五年FCF率25%、市值/FCF倍数30；第五年收入约32.22亿、FCF约8.05亿、假设股权价值约241.65亿，未折现，未计分红、净债务及稀释。另以初始FCF指数100、年增长15%、股数年增长5%，5年企业FCF指数约201.1、每股FCF约157.6，年均每股增长约9.52%。两模型均为假设而非预测。</p>
-<h2>芒格式解读与费曼学习闭环</h2>
-<p>核心：订阅、协作转换成本、低固定资产、高研发、AI与SBC风险。追踪NRR、毛利、研发率、FCF率、SBC/收入、完全摊薄股数、每股FCF、ROIC。企业总现金流增长不同于每股现金流增长。Figma证明产品需求，但长期股东回报仍需正常化利润、AI成本、稀释与估值验证。</p>
-</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">SEC EDGAR：Figma文件检索（通用入口）</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
-<article class="report" id="report-2026-11-23" data-date="2026-11-23" data-title="国星宇航 × SOLV Energy"><header class="report-header"><time datetime="2026-11-23">2026-11-23</time><h1>国星宇航 × SOLV Energy</h1></header><div class="report-body"><h2>国星宇航（Adaspace）｜中国商业航天</h2>
-<p>港交所全球发售招股章程，2026年11月5日，06935。卫星制造、卫星应用、遥感、空间计算与AI，政府、国企、科技、科研及通信客户。Frost &amp; Sullivan估2025中国民营卫星相关业务收入第七、2.1%份额，非定价权证明。</p>
-<table>
-<thead>
-<tr>
-  <th>亿元人民币</th>
-  <th style="text-align:right">2024</th>
-  <th style="text-align:right">2025</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>收入</td>
-  <td style="text-align:right">5.53</td>
-  <td style="text-align:right">7.03</td>
-</tr>
-<tr>
-  <td>毛利率</td>
-  <td style="text-align:right">38.0%</td>
-  <td style="text-align:right">20.4%</td>
-</tr>
-<tr>
-  <td>净亏损</td>
-  <td style="text-align:right">-1.77</td>
-  <td style="text-align:right">-2.56</td>
-</tr>
-<tr>
-  <td>研发</td>
-  <td style="text-align:right">1.42</td>
-  <td style="text-align:right">1.52</td>
-</tr>
-<tr>
-  <td>CFO</td>
-  <td style="text-align:right">-2.13</td>
-  <td style="text-align:right">+0.08</td>
-</tr>
-</tbody>
-</table>
-<p>2026H1收入2.26、亏1.51、毛利39.3%，2025增长27%但高毛利影像项目减少。2025前五客户78%、前五供应商58.3%，H1前五客户91.1%。2026年6月底国企或主导项目贸易票据应收5.46亿（73.1%），超过一年账龄3.05亿；H1 CFO改善至6120万，公司提示全年可能再流出。供应商为卫星材料、软硬件和发射。拟全球发售约3012万H股，最高33.20港元，最终价格及摊薄股数需核。募资用于卫星研发制造、空间计算网络及业务发展，具体分配、治理及主要股东未完整复核。追踪应收账龄、订单回款、制造毛利、发射交付、CapEx、太空计算独立收入。</p>
-<h2>SOLV Energy｜美国光伏储能EPC与运维</h2>
-<p>SEC S-1，2026年公开注册文件，研究IPO及后续发行披露。大型光伏与储能工程设计、采购、施工、运维，收入来自合同而非自有售电资产。优势交付、安全、质量、供应链及客户；风险固定价合同、延期、成本超支和投资周期。</p>
-<table>
-<thead>
-<tr>
-  <th>亿美元</th>
-  <th style="text-align:right">2024</th>
-  <th style="text-align:right">2025</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>收入</td>
-  <td style="text-align:right">18.48</td>
-  <td style="text-align:right">24.90</td>
-</tr>
-<tr>
-  <td>同比</td>
-  <td style="text-align:right">—</td>
-  <td style="text-align:right">+34.8%</td>
-</tr>
-<tr>
-  <td>CFO</td>
-  <td style="text-align:right">1.18</td>
-  <td style="text-align:right">3.32</td>
-</tr>
-<tr>
-  <td>投资现金流</td>
-  <td style="text-align:right">-0.08</td>
-  <td style="text-align:right">-0.77</td>
-</tr>
-</tbody>
-</table>
-<p>CFO改善受利润及营运资金，投资流非CapEx，毛利和费用率未完整复核。大型开发商和项目业主，组件逆变器储能及分包商；前五集中度未核实。增长要拆新合同、订单转化、价格、并购、运维。Up-C，25美元发行净5.525亿，通过购买LLC权益投入，其中4.056亿偿定期贷款；TRA分享未来税益，American Securities仍控制。A类流通股不是全部经济权益，完整摊薄、LLC、债务和TRA未统一，不给确定估值。追踪合同利润、订单、合同资产应收、营运资金、CFO、CapEx、TRA。</p>
-<h2>芒格式结论及费曼练习</h2>
-<p>两家公司都增长，现金回报取决于收入确认、交付成本、客户付款周期、研发资本开支及经济权益分配。国星是技术商业化与应收案例，SOLV是工程现金转换及复杂股权案例。</p>
-</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110500055.pdf" target="_blank" rel="noopener noreferrer">国星宇航 HKEX招股书</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2065636/000119312526239368/d150146ds1.htm" target="_blank" rel="noopener noreferrer">SOLV Energy SEC S-1</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
-<article class="report" id="report-2026-11-16" data-date="2026-11-16" data-title="Aggreko × Windward Bio"><header class="report-header"><time datetime="2026-11-16">2026-11-16</time><h1>Aggreko × Windward Bio</h1></header><div class="report-body"><h2>Aggreko｜全球临时电力、温控服务</h2>
-<p>SEC F-1/A，2026年11月12日。格拉斯哥运营总部、开曼拟上市主体，约17GW设备、80多国，为数据中心、工业、公用事业、矿山、活动、救灾提供租赁、设计、安装、运维、燃料。竞争设备租赁、电力服务、本地承包商及自建供电；设备调度和响应能力为壁垒，市场规模是估算。</p>
-<table>
-<thead>
-<tr>
-  <th>百万美元</th>
-  <th style="text-align:right">FY2024</th>
-  <th style="text-align:right">FY2025</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>净收入</td>
-  <td style="text-align:right">2854</td>
-  <td style="text-align:right">3416</td>
-</tr>
-<tr>
-  <td>增速</td>
-  <td style="text-align:right">—</td>
-  <td style="text-align:right">+19.7%</td>
-</tr>
-<tr>
-  <td>调整后EBITDA</td>
-  <td style="text-align:right">—</td>
-  <td style="text-align:right">约1300</td>
-</tr>
-<tr>
-  <td>EBITDA率</td>
-  <td style="text-align:right">—</td>
-  <td style="text-align:right">约37%</td>
-</tr>
-<tr>
-  <td>净利润</td>
-  <td style="text-align:right">—</td>
-  <td style="text-align:right">-113</td>
-</tr>
-</tbody>
-</table>
-<p>FY2025截至2026年1月3日，利息及外汇647M、折旧摊销543M，CFO 428M、投资净流出1167M（合计-739M非严格FCF）。截至2026年10月3日九个月CFO112M（上年226），应收、应计、预付款占用。美洲1848M（+42%）、欧洲721M（+28%，含并购）、中东非洲亚太588M（+6%）。服务14000余客户，前十集中度未复核；供应设备、发动机、储能燃料，需查维护替换。2026年初债务约59亿美元，PE重组，发行价格及净资未定；需查偿债、控制权、关联交易、旧股。估值看正常化FCF而非调整后EBITDA；追踪设备利用率、维持/扩张CapEx、CFO转换、利率汇率燃料及数据中心周期。</p>
-<h2>Windward Bio｜瑞士临床抗体研发</h2>
-<p>SEC F-1/A 2026年11月9日，定价11月12日。2024年成立、2025年运营，长效抗体WIN378针对TSLP、WIN027等。外部授权缩短发现阶段但需前付款、里程碑和销售分成。哮喘及炎症成熟药物竞争，长间隔给药需临床验证。无产品收入，毛利及客户集中度不适用；依赖外部研发制造。</p>
-<table>
-<thead>
-<tr>
-  <th>百万美元</th>
-  <th style="text-align:right">FY2025</th>
-  <th style="text-align:right">2026H1</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>产品收入</td>
-  <td style="text-align:right">0</td>
-  <td style="text-align:right">0</td>
-</tr>
-<tr>
-  <td>净亏</td>
-  <td style="text-align:right">-48.3</td>
-  <td style="text-align:right">-42.6</td>
-</tr>
-<tr>
-  <td>CFO</td>
-  <td style="text-align:right">-33.3</td>
-  <td style="text-align:right">-25.9</td>
-</tr>
-</tbody>
-</table>
-<p>H1现金流同比多流出16.2M，9月底初估现金证券181.8M。WIN378前期40M（现金20、股权20）、开发里程碑最高320M（另有10M）、销售最高600M；WIN027前期30M、开发100M、销售570M，另分级销售提成。里程碑为条件付款非已发生负债。17美元发行10294117股，毛175M；IPO与同步私募预计净203.8M（按F-1/A假设）。用于WIN378及其他管线、双抗、营运。部分B轮投资者2026年10月放弃第二批55M承诺。完全摊薄股数含优先转换、认股权证、私募尚未统一核实；不能以新发股数估市值。PE/P/S不适用，风险调整管线应扣制造、研发、里程碑、提成及稀释。追踪疗效、给药频率、安全、许可付款、现金及稀释。</p>
-<h2>芒格式结论与费曼学习</h2>
-<p>拥有设备或药物权益并不等于独占资产收益。设备应按生命周期扣维护、更新、融资；药物应扣失败成本、授权对价、分成和稀释。两者均需更多数据才能定价。</p>
-</div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2134090/000110465926126335/tmm-20261112xf1a.htm" target="_blank" rel="noopener noreferrer">Aggreko SEC F-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653df1a.htm" target="_blank" rel="noopener noreferrer">Windward SEC F-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2145089/000119312526458885/d190875dfwp.htm" target="_blank" rel="noopener noreferrer">Windward SEC定价公告</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+</style></head><body><header class="mobile-bar"><button type="button" id="menu-open" aria-controls="sidebar" aria-expanded="false">目录</button><strong>招股书精读</strong><button type="button" class="search-open" id="search-open" aria-controls="sidebar">搜索</button><button type="button" id="mobile-glossary" class="mobile-glossary" aria-controls="glossary" aria-expanded="false">词典</button><button type="button" id="mobile-theme" aria-label="切换夜间模式">夜间</button></header><button type="button" class="drawer-shade" id="drawer-shade" aria-label="关闭目录" tabindex="-1"></button><aside id="sidebar"><button type="button" class="drawer-close" id="drawer-close" aria-label="关闭目录">关闭</button><h2>招股书精读档案</h2><p>单文件 · 离线阅读 · 全文搜索</p><input id="search" type="search" placeholder="搜索公司、术语、行业…" aria-label="全文搜索"><div id="status"></div><div class="controls"><button id="glossary-open" class="glossary-switch" aria-controls="glossary" aria-expanded="false">专业词典</button><button id="clear">显示全部</button><button id="theme">夜间模式</button><button id="append">追加一期</button><button id="save">导出 HTML</button></div><nav id="toc" aria-label="按日期索引"></nav></aside><main id="top"><section class="hero"><div class="meta" id="count"></div><h1>每周招股书精读</h1><p>商业模式 · 财务质量 · 现金流 · 资本配置 · 估值</p><details><summary>阅读及归档说明</summary><p>可直接使用浏览器的 Ctrl+F / ⌘F 搜索全文，或通过目录中的搜索筛选报告。点击带虚线和 + 的专业词汇可在正文展开解释，独立专业词典可按分类和关键词查阅。正文为当前对话中历史报告的结构化整理版，非逐字聊天导出；保留主要经营数据、核心分析、风险、估值和追踪问题。原报告未明确标注的早期日期按周序推算，已标记。历史数据及原链接未重新联网核验，不能替代原始监管文件。</p><p>更新方式：在线档案通过 GitHub 仓库更新；本页“追加一期”及“导出 HTML”仅用于本地副本，不会写回 GitHub。</p></details></section><section id="glossary" class="glossary-panel" hidden><h2>专业词典 · 从零开始</h2><p>按财务、现金流、估值、商业模式、风险与行业分类积累。每个术语包含白话定义、例子和研究意义；点击条目展开。正文中带虚线和 + 的术语可就地展开解释。</p><div class="glossary-toolbar"><input id="glossary-search" type="search" placeholder="搜索术语、英文缩写或解释" aria-label="搜索专业词典"><select id="glossary-category" aria-label="词典分类"><option value="">全部分类</option></select><button type="button" id="glossary-close">返回报告</button></div><div id="glossary-status" class="glossary-meta" aria-live="polite"></div><div id="glossary-list"></div></section><div id="empty">没有匹配的报告。</div><div id="reports"><article class="report" id="report-2026-12-14" data-date="2026-12-14" data-title="CoreWeave · 宁德时代"><header class="report-header"><time datetime="2026-12-14">2026-12-14</time><h1>CoreWeave · 宁德时代</h1></header><div class="report-body"><p>本期研究重资产企业的资本回报。以下为原推送整理版，数字未重新核验，缺失指标不作补填。</p><h2>CoreWeave｜美国 GPU 云服务</h2><p>原始文件：Form 424B4，2025年3月31日申报；2025年10-K；2026年第三季度10-Q；2026年12月7日补充招股书。由加密货币挖矿转向GPU计算基础设施，面向模型训练和推理，竞争者包括AWS、Azure、Google Cloud、Oracle及专业GPU云。主要采用长期承诺采购（Take-or-pay）及按量付费；签约后融资采购GPU、建设数据中心，再交付算力。优势在专业化部署、集群管理与交付，风险在资金实力和供应链依赖。</p><table><thead><tr><th>亿美元</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>营业收入</td><td>约19</td><td>约51</td></tr><tr><td>净亏损</td><td>8.63</td><td>约12</td></tr><tr><td>净利率</td><td>-45%</td><td>-24%</td></tr><tr><td>剩余履约义务 RPO</td><td>151</td><td>607</td></tr></tbody></table><p>2022、2023收入分别约0.16、2.29亿美元。原报告列示2026年9月末RPO约1323亿美元，收入积压订单约1325亿美元，两者不应混同。52座数据中心，已投入使用电力容量1.7+GW、已签约4.6+GW；正在安排最高约43亿美元定期贷款，非已到账。微软为2023及2024最大客户，2025招股书披露OpenAI最高约115.5亿美元服务协议。上下游均有集中风险，前五大客户和供应商具体比例未核验。</p><p>成本包括折旧、电力、租金、网络维护、人员、利息和股权激励；高EBITDA可能掩盖设备消耗及融资成本。经营现金流、CapEx、毛利率、FCF率和ROIC未完整核验。IPO与后续融资应区分新股、老股、资产及公司层面债务；募资用途比例、多类别股份控制权未核验。估值优先研究EV/EBIT、正常化FCF、DCF及资产经济寿命，而非单看EV/EBITDA。追踪计费利用率、算力价格、经济寿命、客户集中、利息覆盖、资本开支及每股现金流。</p><h3>教学模型（非公司实际数据）</h3><p>设备投资100万元，5年直线折旧、无残值，满负荷年收入50万、利用率80%、现金运营成本12万、70%债务融资、8%利率：收入40万，EBITDA 28万（70%），折旧20万，EBIT 8万，利息5.6万，税前利润2.4万（6%），会计盈亏平衡利用率75.2%。若经济寿命缩为3年，其他不变，税前利润约-10.93万。未计贷款本金、营运资金、税费和追加CapEx。</p><h2>宁德时代｜中国动力及储能电池</h2><p>原始文件：港交所全球发售招股章程，2025年5月12日发布。已有A股上市，本次研究H股国际融资。业务涵盖动力电池、储能、材料及回收等；客户为汽车制造商、储能客户。竞争者包括比亚迪、LG Energy Solution、Panasonic Energy、Samsung SDI、亿纬锂能、国轩高科。壁垒来自技术、工艺、良率、成本、认证及交付，但技术路线变化可能导致现有产能贬值。</p><p>增长取决于电动车销量、单车带电量、储能需求、出货量及单价。成本受锂镍石墨等材料、制造效率、折旧、研发、质量、海外运营影响。大客户议价及多供应商策略、原料价格、产能过剩、贸易政策、召回均为风险。现金流取决于产能利用率、存货应收、资本开支与回款。原报告未完整核验历史收入、毛利率、费用率、现金流、客户供应商集中度、控制权和募资分配比例，不提供数字替代。</p><p>初始全球发售约1.179亿股，最高发售价263港元，对应理论毛融资约310.06亿港元（不含规模调整及超额配售，不等于最终净募资）。关注海外工厂、研发、营运资本与资本配置效率，治理关注控制人、关联交易、股权激励及新增股份稀释。估值需结合PE、ROIC、WACC及新增资本回报。追踪单位售价成本、利用率、周转率、海外工厂回报、资本开支、CFO、ROIC。</p><h3>教学模型（非实际数据）</h3><p>量价：初始收入100、成本75，出货+30%、售价-25%、单位成本-20%，收入97.5、毛利19.5、毛利率20%。产能：设计100、利用80%、单位售价1、变动成本0.65、固定成本20，收入80、经营利润8、盈亏平衡利用率约57.1%。经济利润=(ROIC−WACC)×投入资本；投入1000亿元、ROIC 15%、WACC 8%时为70亿元。</p><h2>芒格式比较与费曼复盘</h2><p>两者都须先投入资本再获得收入；算力企业依赖合同、融资及设备寿命，电池企业依赖出货价格、工艺及产能利用率。RPO不是现金，EBITDA不是股东回报，销量增长不必然增加利润。新增资本回报低于资本成本时，扩张可能破坏价值。关键问题：每新增100元经营资本能带来多少可持续税后经营利润及自由现金流？</p><p>术语：RPO剩余履约义务；Backlog积压订单（公司自定义）；Take-or-pay承诺采购；EBITDA息税折旧摊销前利润；EBIT息税前利润；Maintenance CapEx维持性资本开支；Growth CapEx增长性资本开支；ROIC投入资本回报率；WACC加权平均资本成本；Interest Coverage利息覆盖倍数。</p></div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文；历史推送的直接链接未能恢复。数字未重新核验，部分财务与治理指标原报告未完成核验。</p></div><a class="back" href="#top">返回顶部 ↑</a></article><article class="report" id="report-2026-12-07" data-date="2026-12-07" data-title="Chime · 蜜雪冰城"><header class="report-header"><time datetime="2026-12-07">2026-12-07</time><h1>Chime · 蜜雪冰城</h1></header><div class="report-body"><p>本期研究低价终端服务与产业链变现方式。以下为原推送整理版，数据未重新核验。</p><h2>Chime Financial｜美国金融科技 CHYM</h2><p>原始文件：Form 424B4，2025年6月12日申报；原始S-1及2025年10-K。2012年成立于美国，通过合作银行提供账户、支付、储蓄、短期流动性及信用建设，并非传统银行。竞争对手JPMorgan Chase、Capital One、Cash App、SoFi。主要变现是银行卡支付手续费及平台相关服务；降低直接费用，争取工资入账及日常消费。2025年末950万活跃会员。支付规模与新金融产品推动收入，后者可能增加信用风险。</p><table><thead><tr><th>百万美元</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>支付收入</td><td>1276.6</td><td>1500.6</td></tr><tr><td>平台相关收入</td><td>396.7</td><td>686.2</td></tr><tr><td>总收入</td><td>1673.3</td><td>2186.8</td></tr><tr><td>收入增长</td><td>30.9%</td><td>30.7%</td></tr><tr><td>毛利率</td><td>87.6%</td><td>88.0%</td></tr><tr><td>交易及风险损失率</td><td>13.1%</td><td>18.6%</td></tr><tr><td>会员支持及运营费用率</td><td>17.1%</td><td>20.9%</td></tr><tr><td>销售营销费用率</td><td>31.1%</td><td>29.1%</td></tr><tr><td>技术开发费用率</td><td>18.5%</td><td>42.8%</td></tr></tbody></table><p>2025支付收入占比68.6%，低于2024的76.3%。每100美元收入，扣营业成本剩88，扣风险损失剩69.4，扣会员支持及运营剩48.5，扣营销剩19.4，尚未扣技术与管理费用。毛利率受会计分类影响，不能与SaaS直接比较。上市股权激励也可能影响费用。2025 MyPay相关收入约3.335亿美元，包括表内外应收款安排；需关注垫资、风险损失、融资及现金流。客户个体分散，但合作银行、银行卡网络及监管许可集中风险显著；具体比例未核验。CFO、FCF、ROIC未完整核验。</p><p>IPO每股27美元，含超额配售约3680万股、交易总额9.94亿美元，其中公司新发约3070万股、毛募资约8.29亿美元。老股所得不归公司；具体用途、投票权及摊薄股本待核验。估值教学情景：基于2025收入21.868亿美元，五年CAGR 20%、净利率15%、PE 25倍，则第五年股权价值约204亿美元，未折现、未计稀释，非预测。芒格式风险：为了提高用户变现而扩张信用敞口，使轻资本支付转向重风险消费金融。追踪每会员收入、支付规模、MyPay损失率、获客、CFO及股权稀释。</p><h2>蜜雪冰城｜香港 02097</h2><p>原始文件：全球发售招股章程，2025年2月21日；2025年度业绩公告（2026年3月24日）及年报。主要向加盟商销售物料和设备，加盟商承担租金人工装修，终端饮品营业额并非上市公司收入。竞争古茗、茶百道、霸王茶姬、瑞幸，差异在直营比例、供应链与门店经济。优势来自品牌、集中采购生产和仓储配送，风险为价格战、单店饱和及加盟商回报下降。</p><table><thead><tr><th>人民币亿元</th><th>2024</th><th>2025</th></tr></thead><tbody><tr><td>收入</td><td>248.29</td><td>335.60</td></tr><tr><td>毛利润</td><td>80.60</td><td>104.52</td></tr><tr><td>净利润</td><td>44.54</td><td>59.27</td></tr><tr><td>毛利率</td><td>32.5%</td><td>31.1%</td></tr><tr><td>净利率</td><td>17.9%</td><td>17.7%</td></tr><tr><td>每股收益（元）</td><td>12.32</td><td>15.65</td></tr><tr><td>商品设备毛利率</td><td>31.2%</td><td>29.9%</td></tr><tr><td>加盟服务毛利率</td><td>80.4%</td><td>82.6%</td></tr></tbody></table><p>2025收入+35.2%，净利润+33.1%；商品设备327.66亿元（97.6%），加盟及相关服务7.94亿元（2.4%）。物料消耗和门店销售是核心，加盟费不是主要收入。原材料（糖奶茶叶水果包装）及物流影响利润，销售管理研发费用率未核验。2023前五大客户1.1%、前五大供应商15.2%、最大供应商3.9%；2024前9个月分别1.0%、18.3%、6.5%。客户虽分散但仍有行业共同风险。上市公司仍承担工厂、物流、食品安全等资本支出；CFO、FCF、ROIC未完整核验。IPO资金关注供应链产能、品牌海外发展，发行股本、用途比例及持股比例待核验；治理关注创始人控制、关联交易、分红和海外回报。</p><h3>教学模型（非实际门店数据）</h3><p>日销300杯、单价7元、变动成本45%、月租8000、人工12000、其他4000，月营业额63000元、简化经营盈余10650元，盈亏平衡日销约208杯；未计折旧、税、装修及店主机会成本。PE情景：2025净利润59.27亿元×25倍=1481.75亿元股权价值，盈利收益率4%，非实时估值。追踪单店采购、闭店、同店销售、加盟回收期、工厂利用率、原材料、海外利润。</p><h2>芒格式比较与费曼复盘</h2><p>Chime从支付和金融服务变现，蜜雪冰城从食品供应链变现。前者风险偏向信用及监管，后者偏向实体供应和加盟商经营。88%与31.1%的毛利率因成本分类不同不能直接比较。新增门店不保证持续利润；加盟模式不意味着集团零资本开支。关注整个商业体系参与者能否获得合理回报。</p><p>术语：Interchange Fee交换手续费；Credit Loss信用损失；Franchise加盟；Same-store Sales同店销售；Unit Economics单位经济模型；Contribution Margin贡献利润；Operating Leverage经营杠杆；Earnings Yield盈利收益率；ROIC投入资本回报率；FCF自由现金流。</p></div><div class="sources"><h3>原始文件定位</h3><p>文件名称及日期见正文；历史推送的直接链接未能恢复。未重新核验历史数据，原报告未完整复核现金流、募资、治理及ROIC。</p></div><a class="back" href="#top">返回顶部 ↑</a></article><article class="report" id="report-2026-11-30" data-date="2026-11-30" data-title="Figma"><header class="report-header"><time datetime="2026-11-30">2026-11-30</time><h1>Figma</h1><div class="archive-state">原推送正文恢复版 · 图表转为表格或网页模型；引用链接见文末</div></header><div class="report-body"><p>本周原始文件检索中，我能够确认 Figma 的最终招股书及申报记录，但未能充分核验第二家发行人的完整招股文件。因此本期先提供一份可靠的精读，不用未经核实的数据凑足两家。</p>
+<h2>Figma：高增长、高毛利与股东真实回报</h2>
+<p>美国｜协作设计软件｜SaaS。</p>
+<p>原始发行文件：Form 424B4，招股书日期为2025年7月30日，SEC申报日期为2025年7月31日；补充2025财年业绩。</p>
+<p>本期选择的是历史经典发行文件，而非本周新发行项目。Figma的研究价值在于，它同时具备高收入增长、高毛利率、较强客户留存，以及巨额股权激励费用，是研究软件企业真实经济利润的典型案例。</p>
+<h2>一、发行人背景与商业模式</h2>
+<p>Figma成立于2012年，核心业务是基于浏览器的数字产品设计与团队协作软件。</p>
+<p>其商业模式并非单纯向设计师出售工具，而是将设计师、程序员、产品经理及其他参与产品开发的人员纳入同一个协作环境。</p>
+<p>收入主要来自软件订阅，增长路径包括免费用户转化、企业付费席位增加、客户升级以及新产品交叉销售。</p>
+<p>这种模式具有三种潜在优势：</p>
+<p><strong>转换成本：</strong>企业积累的设计文件、组件库和工作流程增加了迁移成本。</p>
+<p><strong>协作网络效应：</strong>同一团队中使用产品的人越多，协作工具的价值可能越高。</p>
+<p><strong>经营杠杆：</strong>软件产品可以服务更多客户，而不需要同比例增加固定资产。</p>
+<p>不过，协作网络效应主要发生在组织内部，并不等于全球性的垄断网络效应。</p>
+<h2>二、行业与竞争格局</h2>
+<table><thead><tr><th>竞争者</th><th>主要竞争领域</th></tr></thead><tbody><tr><td>Adobe</td><td>专业创意设计工具</td></tr><tr><td>Canva</td><td>大众设计与企业内容创作</td></tr><tr><td>Sketch</td><td>UI及数字产品设计</td></tr><tr><td>AI原生开发工具</td><td>从需求直接生成界面及代码</td></tr></tbody></table>
+<p>Figma最大的长期风险，可能不是另一款设计软件拥有更多功能，而是AI改变软件产品的生产流程。</p>
+<p>如果未来用户能够直接通过自然语言生成可运行的产品，传统设计稿在开发流程中的重要性可能下降。</p>
+<p>反过来，如果Figma能够成为AI生成、人工修改、团队协作和工程交付的统一入口，AI也可能扩大其市场。</p>
+<p>目前这两种结果都属于需要验证的产业判断。</p>
+<h2>三、核心财务数据</h2>
+<p>单位：百万美元；2025年数据来自IPO后的全年业绩披露。</p>
+<table><thead><tr><th>指标</th><th>2024年</th><th>2025年</th></tr></thead><tbody><tr><td>营业收入</td><td>749.0</td><td>1,055.8</td></tr><tr><td>收入增长率</td><td>48.3%</td><td>41.0%</td></tr><tr><td>毛利润</td><td>661.5</td><td>870.3</td></tr><tr><td>毛利率</td><td>88.3%</td><td>82.4%</td></tr><tr><td>研发费用率</td><td>100.3%</td><td>97.5%</td></tr><tr><td>销售费用率</td><td>63.0%</td><td>54.5%</td></tr><tr><td>管理费用率</td><td>42.2%</td><td>52.6%</td></tr><tr><td>GAAP经营利润率</td><td>-117.1%</td><td>-122.2%</td></tr></tbody></table>
+<table><thead><tr><th>营业收入变化（百万美元）</th><th>数值</th></tr></thead><tbody><tr><td>2023</td><td>504.9</td></tr><tr><td>2024</td><td>749.0</td></tr><tr><td>2025</td><td>1,055.8</td></tr></tbody></table>
+<p>资料来源：最终招股书及2025财年业绩披露。</p>
+<p>收入连续高速增长，但2025年毛利率下降约5.9个百分点。</p>
+<p>对于一家软件企业而言，这值得关注。尤其需要继续拆解AI推理成本、云服务成本和股权激励费用对毛利率的影响，而不能简单假定软件业务的边际成本始终接近零。</p>
+<h2>四、增长质量：客户是否愿意持续增加支出？</h2>
+<p>招股书中最值得关注的经营指标是NRR，即净收入留存率。</p>
+<table><thead><tr><th>时间</th><th>NRR</th><th>ARR超过10万美元的客户</th></tr></thead><tbody><tr><td>2023年末</td><td>122%</td><td>630</td></tr><tr><td>2024年末</td><td>134%</td><td>963</td></tr><tr><td>2025年3月末</td><td>132%</td><td>1,031</td></tr></tbody></table>
+<p>NRR达到132%，意味着按照公司的统计口径，既有客户群体的收入在考虑扩张、缩减和流失后，较基准期增加约32%。</p>
+<p>这是比注册用户数量更有价值的经营指标。</p>
+<p>但NRR并不保证未来增长。如果企业客户逐渐完成席位扩张，或者AI工具降低了企业所需的设计人员数量，NRR可能下降。</p>
+<h2>五、利润表最大的陷阱：一次性收入与股权激励</h2>
+<p>Figma的历史净利润出现过非常剧烈的波动。</p>
+<table><thead><tr><th>年份</th><th>净利润</th></tr></thead><tbody><tr><td>2023年</td><td>+7.38亿美元</td></tr><tr><td>2024年</td><td>-7.32亿美元</td></tr></tbody></table>
+<p>其中两个重要事件分别是Adobe收购终止产生的补偿收入，以及2024年集中确认的巨额股权激励费用。</p>
+<p>因此，不能直接认为Figma在2023年是一家高利润企业，而在2024年突然失去盈利能力。</p>
+<p>更值得研究的是正常化经营利润。</p>
+<table><thead><tr><th>经营利润率</th><th>2024年</th></tr></thead><tbody><tr><td>GAAP经营利润率</td><td>-117%</td></tr><tr><td>公司调整后经营利润率</td><td>+17%</td></tr></tbody></table>
+<p>两者之间的差异极大。</p>
+<p><strong>但股权激励不是没有成本。</strong></p>
+<p>虽然发放股票不一定立即消耗现金，却可能稀释现有股东的经济权益。长期研究时，不能永久将股权激励从经营成本中排除。</p>
+<h2>六、现金流：轻资产模式的真实优势</h2>
+<p>单位：百万美元。</p>
+<table><thead><tr><th>指标</th><th>2023年</th><th>2024年</th></tr></thead><tbody><tr><td>经营现金流</td><td>1,047.3</td><td>-61.7</td></tr><tr><td>资本开支</td><td>6.4</td><td>6.5</td></tr><tr><td>自由现金流</td><td>1,041.0</td><td>-68.2</td></tr><tr><td>调整后自由现金流</td><td>91.8</td><td>181.3</td></tr><tr><td>调整后FCF率</td><td>18.2%</td><td>24.2%</td></tr></tbody></table>
+<p>2024年资本开支仅相当于收入的约0.87%，这是软件商业模式相对于制造业的重要优势。</p>
+<p>但资本开支低不意味着维持竞争力的成本低。软件研发人员、AI算力、云服务和客户获取成本主要体现在经营费用中。</p>
+<p>2024年调整后自由现金流率达到24.2%，提供了一个较积极的经营信号，但调整项目仍需逐项审查。</p>
+<p>尤其需要区分：<strong>企业账面自由现金流，与考虑股权稀释之后的每股经济回报。</strong></p>
+<h2>七、客户与供应商集中度</h2>
+<p>Figma的终端客户横跨不同规模和行业的企业，其客户结构具有一定分散性。</p>
+<p>但本期没有完成前五大客户收入占比及主要云供应商采购占比的逐项核验，因此不提供具体集中度数字。</p>
+<p>真正需要追踪的供应端风险包括云基础设施、AI模型服务、核心技术人才及第三方软件依赖。</p>
+<p>如果未来AI功能成为主要产品能力，Figma可能从传统的低边际成本软件企业，逐渐变成需要承担更多可变推理成本的软件企业。</p>
+<p>这将直接影响其长期毛利率。</p>
+<h2>八、IPO募资用途与治理</h2>
+<p>Figma最终发行价为每股33美元，公司新发行约1247万股。</p>
+<p>公司新股毛融资额约4.12亿美元，不包含现有股东出售股份所得。</p>
+<p>招股书披露，公司计划利用发行净募资偿还与限制性股票单位结算税款相关的循环信贷借款，相关借款约3.305亿美元。</p>
+<p>这一资金用途值得特别关注。</p>
+<p>它并不是简单地将IPO资金全部投入产品研发或市场扩张，而是涉及历史股权激励结算产生的资金需求。</p>
+<p>治理方面，Figma采用多类别普通股结构。普通公众股东的经济权益与投票控制权并不完全对应。</p>
+<p>后续应重点审查创始人投票权、员工股权激励、股份解禁以及完全摊薄股本增长速度。</p>
+<h2>九、估值压力测试</h2>
+<p>Figma的历史利润受到特殊会计事项影响，因此直接使用历史PE容易产生误导。</p>
+<p>本期使用一个简化的长期自由现金流估值模型，观察收入规模、利润率与估值之间的关系。</p>
+<p>以下是纯假设情景，不是Figma的当前市值、目标价或盈利预测。</p>
+<div class="calc" data-model="figma-value"><p>基准情景：2025年收入10.56亿美元，未来五年CAGR 25%，第五年自由现金流率25%，股权市值/FCF 30倍。未折现，未计入分红、净债务变化及股权稀释。</p></div>
+<p>这个模型最有价值的地方，是能够反向检验高估值究竟要求企业实现怎样的增长率和现金利润率。</p>
+<h2>十、芒格式解读</h2>
+<table><thead><tr><th>研究维度</th><th>判断</th></tr></thead><tbody><tr><td>商业模式</td><td>订阅制，具有持续收入基础</td></tr><tr><td>护城河</td><td>团队协作、工作流程、转换成本</td></tr><tr><td>固定资产强度</td><td>低</td></tr><tr><td>研发资本需求</td><td>高</td></tr><tr><td>定价权</td><td>具有一定基础，仍需验证</td></tr><tr><td>周期性</td><td>受企业软件支出影响</td></tr><tr><td>资本配置风险</td><td>股权激励与AI投入</td></tr><tr><td>最大反向风险</td><td>AI改变设计工作流程</td></tr></tbody></table>
+<p>Figma最值得研究的地方，是它已经从单一设计工具逐步发展为企业协作环境。</p>
+<p>但真正优秀的软件企业，不仅需要高客户留存和高毛利率，还需要证明自己能够在维持技术竞争力的同时，持续提高<strong>每股自由现金流</strong>。</p>
+<p>这是比收入增长更严格的标准。</p>
+<h2>十一、后续追踪指标</h2>
+<table><thead><tr><th>指标</th><th>验证目标</th></tr></thead><tbody><tr><td>NRR</td><td>客户扩张能力</td></tr><tr><td>毛利率</td><td>AI及云服务成本</td></tr><tr><td>研发费用率</td><td>技术投入效率</td></tr><tr><td>FCF率</td><td>现金创造能力</td></tr><tr><td>股权激励／收入</td><td>员工激励成本</td></tr><tr><td>完全摊薄股数</td><td>股东稀释程度</td></tr><tr><td>每股自由现金流</td><td>最终经济回报</td></tr><tr><td>ROIC</td><td>长期资本配置效率</td></tr></tbody></table>
+<h2>十二、费曼学习闭环</h2>
+<p>本周需要掌握一个核心概念：<strong>为什么高毛利率的软件企业，不一定是高股东回报企业？</strong></p>
+<p>假设一家软件企业每年创造100元自由现金流，但同时不断向员工发行新股。</p>
+<div class="calc" data-model="figma-dilution"><p>初始自由现金流指数100，FCF年增长15%，股数年增长5%。比较五年后的企业总FCF与每股FCF，以及每股FCF年复合增长率。</p></div>
+<p>这个简化模型解释了为什么研究SaaS企业时，不能只关注ARR、收入增长和调整后自由现金流。</p>
+<p><strong>企业整体创造的价值增长，与每一股所拥有的价值增长，是两个不同的概念。</strong></p>
+<p>本期最终判断：Figma已经验证了较强的产品需求和客户扩张能力，但其长期股东回报仍需要结合AI成本、股权激励、正常化利润率和估值进行判断。它是一份研究SaaS经济模型、会计利润与股权稀释关系的优质招股书。</p></div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener noreferrer">SEC EDGAR：Figma文件检索（通用入口）</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p><h3>本次补查的监管机构文件链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/1579878/000162828025037014/figma424b4.htm" target="_blank" rel="noopener noreferrer">Figma 最终招股书 Form 424B4（2025-07-31申报）</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1579878/000162828025037014/0001628280-25-037014-index.html" target="_blank" rel="noopener noreferrer">SEC申报记录</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1579878/000162828026026646/figma2026annualreport.pdf" target="_blank" rel="noopener noreferrer">2025财年年度报告</a></li></ul><p>本次补查仅用于恢复文件定位，不代表已重新审计原报告全部数字。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-11-23" data-date="2026-11-23" data-title="国星宇航 × SOLV Energy"><header class="report-header"><time datetime="2026-11-23">2026-11-23</time><h1>国星宇航 × SOLV Energy</h1><div class="archive-state">原推送正文恢复版 · 图表转为表格或网页模型；引用链接见文末</div></header><div class="report-body"><p>本周选择两家尚未在本系列分析过的企业，分别来自中国商业航天和美国新能源工程服务业。</p>
+<table><thead><tr><th>发行人</th><th>市场及商业模式</th><th>核心研究问题</th></tr></thead><tbody><tr><td>国星宇航（Adaspace）</td><td>香港｜卫星制造、卫星应用与太空计算</td><td>技术投入和收入增长，为什么没有转化为稳定利润与回款？</td></tr><tr><td>SOLV Energy</td><td>美国｜光伏、储能工程建设与运维</td><td>新能源行业的高增长，如何转化为工程承包商的现金回报？</td></tr></tbody></table>
+<p>这次有一个特别值得研究的对照：<strong>国星宇航拥有卫星技术和制造能力，但客户回款周期长；SOLV Energy不依赖拥有发电资产赚钱，而是通过建设和维护能源设施获得收入。</strong></p>
+<h2>一、国星宇航：商业航天的真正难点可能是回款</h2>
+<p>原始文件：港交所全球发售招股章程，2026年11月5日；股票代码06935。</p>
+<h3>1. 发行人及商业模式</h3>
+<p>国星宇航是一家中国商业航天企业，主要从事卫星研发制造、卫星相关解决方案及空间计算技术开发。</p>
+<p>其业务涉及卫星硬件、遥感数据、卫星应用及AI计算等方向，客户包括政府机构、国有企业、科技公司、科研机构和通信服务商。</p>
+<p>商业模式的关键不是单纯出售卫星，而是尝试建立从卫星制造到应用解决方案的价值链。</p>
+<p>根据招股书引用的Frost &amp; Sullivan研究，公司2025年在中国民营商业航天卫星相关业务中按收入排名第七，市场份额约2.1%。这一排名属于第三方行业估算，不能据此推断其拥有稳定定价权。</p>
+<h3>2. 财务表现</h3>
+<p>单位：人民币亿元；毛利率按收入及销售成本计算。</p>
+<table><thead><tr><th>指标</th><th>2024年</th><th>2025年</th></tr></thead><tbody><tr><td>收入</td><td>5.53</td><td>7.03</td></tr><tr><td>毛利率</td><td>38.0%</td><td>20.4%</td></tr><tr><td>净亏损</td><td>-1.77</td><td>-2.56</td></tr><tr><td>研发费用</td><td>1.42</td><td>1.52</td></tr><tr><td>经营现金流</td><td>-2.13</td><td>+0.08</td></tr></tbody></table>
+<p>2026年上半年：收入2.26亿元，净亏损1.51亿元，毛利率39.3%。年度数据与半年数据不可直接同比。</p>
+<p>2025年收入增长约27%，毛利率却从38.0%降至20.4%。招股书解释，部分高毛利卫星影像销售项目贡献下降，业务组合发生变化。</p>
+<p>因此，不能仅凭收入增长认定规模经济已经形成。公司2025年仍然亏损，且应收款减值损失较高。</p>
+<h3>3. 客户和供应商集中度</h3>
+<table><thead><tr><th>2025年</th><th>比例</th></tr></thead><tbody><tr><td>前五大客户收入占比</td><td>78.0%</td></tr><tr><td>前五大供应商采购占比</td><td>58.3%</td></tr></tbody></table>
+<p>2026年上半年，前五大客户收入占比进一步达到91.1%。</p>
+<p>这说明公司对少数项目和客户依赖很强。卫星订单交付时点、客户验收与结算安排都可能显著影响单期收入。</p>
+<p>供应端则依赖卫星材料、软件硬件及发射服务供应商，发射延期或供应链中断都可能影响交付。</p>
+<h3>4. 最值得关注的财务风险：应收账款</h3>
+<p>截至2026年6月30日，公司贸易及票据应收款中，约5.46亿元来自国企客户或国企主导项目，占相关应收款总额73.1%。</p>
+<p>其中，账龄超过一年的贸易及票据应收款约3.05亿元。</p>
+<p>这不意味着全部都会形成坏账，但说明销售确认和现金回收之间存在明显时间差。</p>
+<p>2025年经营现金流仅约820万元，相对于7.03亿元收入，现金创造能力仍然薄弱。2026年上半年经营现金流改善至约6120万元，但公司同时提示全年可能重新出现经营现金净流出。</p>
+<p><strong>芒格式判断：</strong>这家公司的核心风险不仅是卫星能否成功发射，还包括技术投入最终能否形成可重复、可回款的商业需求。</p>
+<h3>5. 募资、治理与估值</h3>
+<p>招股章程披露拟全球发售约3012万股H股，招股价上限为每股33.20港元。最终发行价格和上市后完全摊薄股本应以定价及配发结果为准，不能仅凭发行股数计算公司总估值。</p>
+<p>公司募资计划涉及卫星研发制造、空间计算网络、技术能力及业务发展。具体分配比例和最终净募资，本期尚未逐项复核，因此不作精确资金配置判断。</p>
+<p>治理方面，需要继续核实上市后主要股东控制权、股份激励和关联交易。研发支出与股权激励对净利润的影响，也需要持续区分。</p>
+<p>后续最值得追踪的是<strong>应收款账龄、订单实际回款、卫星制造毛利率、发射交付节奏、资本开支，以及太空计算业务是否形成独立的商业收入</strong>。</p>
+<h2>二、SOLV Energy：新能源产业增长，不等于工程商利润无限增长</h2>
+<p>原始文件：美国SEC Form S-1，2026年公开注册文件；本次核验使用其IPO及后续发行相关披露。</p>
+<h3>1. 商业模式与竞争格局</h3>
+<p>SOLV Energy主要从事大型光伏及储能项目的工程设计、采购、施工和后续运维服务。</p>
+<p>它与太阳能组件制造商不同，也不同于持有光伏电站、依靠售电收入获得回报的电力企业。</p>
+<p>它主要依靠<strong>工程项目合同、施工管理能力、采购组织能力及后续运维服务</strong>获得收入。</p>
+<p>竞争优势来自大型项目交付经验、供应链协调、施工管理、安全与质量控制及客户关系。</p>
+<p>但工程承包通常存在项目成本超支、工期延误、固定总价合同风险和客户投资周期波动，因此不能因为下游新能源装机需求增长，就直接推断承包商净利率必然提高。</p>
+<h3>2. 收入与现金流</h3>
+<p>单位：亿美元。</p>
+<table><thead><tr><th>指标</th><th>2024年</th><th>2025年</th></tr></thead><tbody><tr><td>收入</td><td>18.48</td><td>24.90</td></tr><tr><td>收入增长</td><td>—</td><td>+34.8%</td></tr><tr><td>经营现金流</td><td>1.18</td><td>3.32</td></tr><tr><td>投资现金流净额</td><td>-0.08</td><td>-0.77</td></tr></tbody></table>
+<p>2025年经营现金流明显改善，达到约3.32亿美元，较2024年增长约1.82倍。公司披露增长主要受利润增加推动，同时受到营运资金变动影响。</p>
+<p>这与国星宇航形成鲜明对比：两者收入都在增长，但SOLV Energy已经表现出更强的经营现金创造能力。</p>
+<p>不过，投资现金流净额不能直接当作资本开支，必须区分并购、固定资产购置和其他投资活动。因此本期不提供未经核实的自由现金流率。</p>
+<p>毛利率、营业费用率和净利润率的完整可比口径，本次未逐项完成复核，不使用估计值填充。</p>
+<h3>3. 客户、供应商与增长质量</h3>
+<p>SOLV Energy的主要客户是大型能源开发商和项目业主。其业务通常具有合同金额大、项目周期长的特点。</p>
+<p>真正需要分析的客户集中风险不只是前五大客户收入占比，还包括同一客户多个项目是否集中在相近建设周期，以及大型项目延期对收入和现金流的影响。</p>
+<p>供应商方面，组件、逆变器、储能设备和工程分包商的交付能力都会影响成本与工期。本期没有可靠复核前五大供应商采购比例，因此不作定量结论。</p>
+<p>需要进一步区分的增长来源是：新签合同、已签订单转化、项目价格变化、并购贡献和运维业务的持续性收入。</p>
+<h3>4. IPO融资与治理结构</h3>
+<p>SOLV Energy的上市交易采用较复杂的Up-C结构，即上市公司持有运营LLC的部分权益，原有股东继续直接持有部分LLC权益。</p>
+<p>原始文件披露的IPO交易中，以每股25美元发行股份，所得净资金约5.525亿美元，并通过购买运营LLC权益的方式将资金投入相关主体。其中约4.056亿美元用于偿还原有定期贷款。</p>
+<p>此外，公司存在Tax Receivable Agreement（税收收益分享协议）。这类安排可能使部分未来税收利益以合同付款形式流向原有权益持有人。</p>
+<p>因此，上市后股东需要同时理解：上市公司股份、运营LLC经济权益、潜在权益转换以及税收收益分享义务。</p>
+<p>原有私募股东American Securities在IPO后仍拥有显著投票控制权。后续发行文件显示，公司仍属于纳斯达克规则下的受控公司。</p>
+<h3>5. 估值与风险</h3>
+<p>SOLV Energy已经有上市交易价格和发行文件中的历史财务资料，但要计算可比PE、EV/EBITDA和FCF收益率，仍需统一发行后完全摊薄股数、LLC权益、净债务及税收收益分享安排。</p>
+<p>直接用A类流通股数量乘股价，可能低估整个企业的经济权益价值。</p>
+<p>后续重点追踪<strong>工程项目毛利率、订单储备转化、合同资产和应收账款、营运资金需求、经营现金流、资本开支，以及税收收益分享协议对股东现金流的影响</strong>。</p>
+<p><strong>阶段性判断：</strong>SOLV Energy比早期商业航天企业更接近已经验证现金流的成熟商业模式，但其利润仍然受工程合同执行、客户资本开支周期和治理结构影响。</p>
+<h2>三、本周芒格式结论</h2>
+<table><thead><tr><th>研究维度</th><th>国星宇航</th><th>SOLV Energy</th></tr></thead><tbody><tr><td>核心能力</td><td>卫星技术及制造</td><td>大型工程交付</td></tr><tr><td>2025收入增长</td><td>约27%</td><td>约35%</td></tr><tr><td>2025经营现金流</td><td>约0.08亿元人民币</td><td>约3.32亿美元</td></tr><tr><td>资本压力</td><td>研发、制造、发射</td><td>项目执行、营运资金</td></tr><tr><td>主要风险</td><td>客户集中、回款、技术商业化</td><td>合同利润率、周期、治理</td></tr><tr><td>当前研究重点</td><td>现金转换能力</td><td>资本回报质量</td></tr></tbody></table>
+<p>这两家公司最重要的区别，不是技术含量高低，而是<strong>商业合同能否稳定地转化为利润和现金</strong>。</p>
+<p>国星宇航需要证明，卫星技术及空间计算投入能够形成规模化、可重复且及时回款的需求。</p>
+<p>SOLV Energy则需要证明，随着项目规模增长，公司能够保持合同利润率、控制营运资金，并让新增业务持续创造正现金回报。</p>
+<h3>费曼学习闭环</h3>
+<p>本周可以用一个问题检验自己是否理解了这两种商业模式：</p>
+<p><strong>假设两家公司明年收入都增长30%，为什么股东最终获得的现金可能完全不同？</strong></p>
+<p>答案在于收入确认、项目交付成本、客户付款周期、研发及资本开支，以及上市后经济权益分配方式。</p>
+<p>本期原始文件核验较充分的部分是国星宇航的历史财务、客户与供应商集中度，以及SOLV Energy的收入、经营现金流和上市结构。两家公司尚未逐项复核的募资细分、费用附注和完全摊薄估值均保留为待核验事项，不将不完整数据包装成确定结论。</p>
+<p><strong>本周最终判断：国星宇航更适合作为商业航天技术商业化与应收款风险案例；SOLV Energy更适合作为新能源工程服务的现金转换和复杂股权结构案例。</strong></p></div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.hkexnews.hk/listedco/listconews/sehk/2026/1105/2026110500055.pdf" target="_blank" rel="noopener noreferrer">国星宇航 HKEX招股书</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2065636/000119312526239368/d150146ds1.htm" target="_blank" rel="noopener noreferrer">SOLV Energy SEC S-1</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
+<article class="report" id="report-2026-11-16" data-date="2026-11-16" data-title="Aggreko × Windward Bio"><header class="report-header"><time datetime="2026-11-16">2026-11-16</time><h1>Aggreko × Windward Bio</h1><div class="archive-state">原推送正文恢复版 · 图表转为表格或网页模型；引用链接见文末</div></header><div class="report-body"><p>本期选择两家此前未分析的企业，均有可核验的SEC原始注册文件。它们分别代表两种资本密集型商业模式：一家通过持有发电设备向客户提供能源服务，另一家通过购买药物研发权益建立临床管线。</p>
+<table><thead><tr><th>发行人</th><th>业务与市场</th><th>核心研究问题</th></tr></thead><tbody><tr><td>Aggreko</td><td>全球临时电力及温控服务；拟赴美上市</td><td>EBITDA利润率接近40%，为何自由现金流仍承压？</td></tr><tr><td>Windward Bio Group</td><td>瑞士生物技术；美国纳斯达克IPO</td><td>临床资产的许可费和里程碑付款，如何改变药物的最终投资回报？</td></tr></tbody></table>
+<p>两家公司虽都在美国资本市场融资，但分别具有开曼群岛和瑞士注册主体，业务、收入确认方式和资本结构差异显著。本期没有为了追求地域多样性而牺牲原始披露质量。</p>
+<h2>一、Aggreko：高EBITDA不等于高自由现金流</h2>
+<p>原始文件：SEC Form F-1/A，2026年11月12日提交。</p>
+<h3>1. 发行人背景与行业</h3>
+<p>Aggreko的运营总部位于英国格拉斯哥，拟上市主体在开曼群岛注册。公司为数据中心、工业设施、公用事业、矿山、活动场馆及灾害救援提供电力和温控解决方案。</p>
+<p>截至2026年初，公司披露拥有约17GW设备容量、服务超过80个国家的客户。</p>
+<p>它不是传统电力公用事业公司，也不只是设备出租商。其商业模式包含设备租赁、项目设计、安装、运营维护、燃料及相关服务。</p>
+<p>主要竞争来自设备租赁企业、专业电力服务商、当地发电承包商及客户自建供电方案。其竞争优势取决于设备调度能力、项目响应速度、全球服务网络和可靠性。公司声称的市场规模及未来增长预测属于管理层估算，不能直接作为估值依据。</p>
+<h3>2. 收入与盈利</h3>
+<p>单位：百万美元；FY2025指截至2026年1月3日的财年。</p>
+<table><thead><tr><th>指标</th><th>FY2024</th><th>FY2025</th></tr></thead><tbody><tr><td>净收入</td><td>2,854</td><td>3,416</td></tr><tr><td>同比增长</td><td>—</td><td>+19.7%</td></tr><tr><td>调整后EBITDA</td><td>—</td><td>约1,300</td></tr><tr><td>调整后EBITDA率</td><td>—</td><td>约37%</td></tr><tr><td>净利润</td><td>—</td><td>-113</td></tr></tbody></table>
+<p>FY2025收入增长约20%，但公司仍录得1.13亿美元净亏损。</p>
+<p>原因之一是利息及外汇相关费用高达约6.47亿美元，折旧和摊销约5.43亿美元。仅这两项就足以解释为什么很高的调整后EBITDA无法直接转化为净利润。</p>
+<p>这里尤其需要区分毛利率与调整后EBITDA率。公司设备折旧属于经营资产消耗，不应该因为EBITDA排除了折旧，就认为这部分成本没有经济意义。</p>
+<h3>3. 现金流：最值得研究的矛盾</h3>
+<table><thead><tr><th>FY2025现金流</th><th>金额</th></tr></thead><tbody><tr><td>经营现金流</td><td>4.28亿美元</td></tr><tr><td>投资现金流净额</td><td>-11.67亿美元</td></tr></tbody></table>
+<p>FY2025投资现金净流出约11.67亿美元，明显超过经营现金流。两者合计为负7.39亿美元。</p>
+<p>但这个差额<strong>不是严格的自由现金流</strong>，因为投资现金流还可能包含并购及其他投资活动。要计算标准FCF，仍需逐项提取固定资产购置、租赁资产相关现金支出及其他项目。</p>
+<p>最新九个月情况同样值得警惕：截至2026年10月3日，经营现金流只有1.12亿美元，较上年同期2.26亿美元下降约50%。主要原因包括应收款、应计收入、预付款和其他营运资金项目占用增加。</p>
+<p>这说明增长带来了明显资金需求。</p>
+<h3>4. 增长驱动与客户结构</h3>
+<p>截至2026年10月3日的九个月：</p>
+<table><thead><tr><th>地区</th><th>收入</th><th>同比</th></tr></thead><tbody><tr><td>美洲</td><td>1,848百万美元</td><td>+42%</td></tr><tr><td>欧洲</td><td>721百万美元</td><td>+28%</td></tr><tr><td>中东、非洲及亚太</td><td>588百万美元</td><td>+6%</td></tr></tbody></table>
+<p>美洲增长主要来自数据中心、建筑基础设施、公用事业和大型活动。欧洲增长还受到收购业务并表影响。</p>
+<p>这意味着不能把全部增长视为同店或同设备规模的自然增长。</p>
+<p>公司披露全球服务客户超过14,000家，终端行业较为分散。但本次没有完成前十大客户收入比例及前十大设备供应商采购比例的逐项核对，因此不对集中度作定量结论。</p>
+<p>供应端应重点关注发电机、发动机、储能设备和燃料供应商，以及关键设备的维护与替换成本。</p>
+<h3>5. 募资、治理与估值</h3>
+<p>Aggreko在私募资本控制下进行了重组，拟通过IPO重新进入公开市场。招股文件还涉及现有赞助方出资、股份重组及董事共同投资安排。</p>
+<p>截至本次文件版本，部分发行价格和净募资数据仍为空白，因此不能可靠计算最终发行市值或IPO市盈率。</p>
+<p>公司截至2026年初披露约59亿美元债务，说明资本结构是研究重点。IPO资金安排需要结合最终定价文件、偿债用途及重组后的债务余额重新核对。</p>
+<p>治理方面，需要关注原有私募股东的上市后控制权、关联交易、董事会组成和潜在老股出售。</p>
+<p><strong>估值应优先使用企业价值与正常化经营现金流、维持性资本开支后的自由现金流，而不是只使用EV/Adjusted EBITDA。</strong></p>
+<h3>6. 主要风险与追踪问题</h3>
+<p>最大的风险是设备投入回报不足：新设备需要先投入资金，客户合同和设备利用率却未必能够覆盖完整经济寿命内的折旧、融资和维护成本。</p>
+<p>此外还存在利率、汇率、燃料成本、客户项目延期及数据中心需求不及预期的风险。</p>
+<p>下一步最值得追踪三个指标：设备利用率、维持性与扩张性资本开支的拆分，以及经营现金流对调整后EBITDA的转换率。</p>
+<p><strong>阶段性判断：Aggreko具有真实经营规模和需求增长，但目前不能仅凭约37%的调整后EBITDA率认定它是一家高现金回报企业。</strong></p>
+<h2>二、Windward Bio：买入药物权益，不等于拥有全部未来利润</h2>
+<p>原始文件：SEC Form F-1/A，2026年11月9日；发行定价公告2026年11月12日。</p>
+<h3>1. 发行人背景与商业模式</h3>
+<p>Windward Bio Group AG于2024年在瑞士成立，2025年开始运营，专注研发长效抗体药物，目标适应症包括哮喘和其他炎症性疾病。</p>
+<p>其主要候选药物WIN378针对TSLP信号通路，另有WIN027等研发项目。</p>
+<p>这家公司的特殊之处在于：它的重要药物权益来自外部授权，而不是全部由内部原创研发产生。</p>
+<p>这种模式可能缩短早期药物发现阶段，但通常需要支付首付款、研发里程碑款、销售里程碑款和未来销售分成。</p>
+<p>因此，药物最终成功，也不意味着全部商业价值都归属于Windward股东。</p>
+<h3>2. 行业竞争与临床风险</h3>
+<p>公司面向的哮喘及炎症性疾病市场已经存在成熟治疗方案和在研生物制剂。</p>
+<p>Windward希望通过更长的给药间隔改善患者体验，但必须在人体临床研究中证明疗效、安全性、持续作用时间和可接受的风险收益比。</p>
+<p>不能因为药物作用机制合理，就认定其具有临床优势。</p>
+<p>公司目前没有产品销售收入，传统毛利率、销售费用率和客户集中度指标均不具备成熟商业企业的解释意义。未来收入可能来自药物销售、合作开发或授权付款，但目前不能将这些潜在收入视为已经签订的销售合同。</p>
+<h3>3. 财务与现金消耗</h3>
+<p>单位：百万美元。</p>
+<table><thead><tr><th>指标</th><th>FY2025</th><th>2026H1</th></tr></thead><tbody><tr><td>产品销售收入</td><td>0</td><td>0</td></tr><tr><td>净亏损</td><td>-48.3</td><td>-42.6</td></tr><tr><td>经营现金流</td><td>-33.3</td><td>-25.9</td></tr></tbody></table>
+<p>2026年上半年经营现金流流出较上年同期增加约1620万美元。</p>
+<p>公司2026年9月30日初步估计持有约1.818亿美元现金、现金等价物及可交易证券，但该数字未经审计，仍可能调整。</p>
+<p>不能简单用半年现金消耗乘以二来预测未来现金跑道，因为临床试验、药物生产及里程碑付款通常并非均匀发生。</p>
+<h3>4. 最重要的财务结构：许可付款</h3>
+<p>Windward披露了两组具有代表性的许可安排。</p>
+<table><thead><tr><th>项目</th><th>WIN378</th><th>WIN027</th></tr></thead><tbody><tr><td>已约定前期对价</td><td>40百万美元</td><td>30百万美元</td></tr><tr><td>潜在开发里程碑</td><td>最高约320百万美元*</td><td>最高100百万美元</td></tr><tr><td>潜在销售里程碑</td><td>最高600百万美元</td><td>最高570百万美元</td></tr></tbody></table>
+<p>* WIN378所列开发里程碑金额不包含文件另外提及的1000万美元相关里程碑付款。以上均须遵守合同触发条件，不能视为已发生债务。</p>
+<p>WIN378前期对价中约2000万美元为现金、2000万美元为股权；WIN027则包含现金与股权形式的付款，并有未来分级销售提成安排。</p>
+<p>这产生一个重要的投资判断：</p>
+<p>即使一款药物成功上市，Windward仍需要向原始权益方支付部分经济收益。</p>
+<p>所以估值不能只计算未来药物销售额，还必须扣除商业化费用、制造成本、研发投入、未来里程碑款、销售分成和潜在股权稀释。</p>
+<h3>5. IPO募资与股权治理</h3>
+<p>11月12日，公司宣布以每股17美元发行10,294,117股，IPO毛募资约1.75亿美元，不含超额配售。</p>
+<p>公司还安排了相关私募融资。此前F-1/A以17美元假设发行价估算，IPO及同步私募扣除费用后可获得约2.038亿美元净募资；最终金额需要以交易完成后的文件核实。</p>
+<p>资金计划主要用于WIN378临床推进、其他候选药物开发、双特异性抗体项目前期研究及一般营运资金。</p>
+<p>Windward历史融资由多家医疗投资机构参与。原有投资者、优先股转换、认股权证和同步私募可能影响上市后的完全摊薄股本。</p>
+<p>此外，公司在2026年10月披露，部分B轮投资者放弃了原定5500万美元第二批融资承诺。这说明未来融资安排具有不确定性，不能将历史融资计划视为已经到账的现金。</p>
+<h3>6. 估值与后续追踪</h3>
+<p>按17美元发行价，能够确认的是本次新股发行规模，不能仅据此计算完整股权市值。</p>
+<p>完整估值还需要发行后普通股数量、优先股转换、认股权证、期权和同步私募的最终结果。</p>
+<p>对于Windward，市盈率和市销率都不适用。</p>
+<p>更合理的方法是<strong>风险调整后的药物管线价值</strong>，即对各候选药物未来可能产生的现金流，考虑临床失败、研发成本、商业化成本、授权分成和时间价值。</p>
+<p>本次最值得继续追踪的是WIN378临床数据、药物实际给药间隔与疗效、未来授权里程碑触发、季度现金消耗、研发管线推进速度，以及发行后完全摊薄股本。</p>
+<p><strong>阶段性判断：Windward拥有值得研究的临床资产，但尚未证明产品能够商业化，更没有证明药物成功后股东可以获得足够高的资本回报。</strong></p>
+<h2>三、本周横向比较</h2>
+<table><thead><tr><th>维度</th><th>Aggreko</th><th>Windward Bio</th></tr></thead><tbody><tr><td>经营阶段</td><td>成熟经营</td><td>临床研发</td></tr><tr><td>收入模式</td><td>电力及温控服务</td><td>未来药品或授权收入</td></tr><tr><td>资本投入</td><td>设备与营运资金</td><td>研发及许可付款</td></tr><tr><td>经营现金流</td><td>正，但转换率承压</td><td>持续为负</td></tr><tr><td>主要护城河</td><td>设备网络、交付能力</td><td>药物权益、临床成果</td></tr><tr><td>主要财务风险</td><td>高债务、资本开支</td><td>研发失败、再融资</td></tr><tr><td>估值重点</td><td>正常化自由现金流</td><td>风险调整后的管线价值</td></tr></tbody></table>
+<h2>四、芒格式解读与费曼学习闭环</h2>
+<p>本周两份文件说明，<strong>拥有资产与真正拥有资产产生的经济收益，是两回事。</strong></p>
+<p>Aggreko拥有设备，但需要不断支付更新、维护、融资和运营成本。其调整后EBITDA并不是设备资产能够持续向股东分配的现金。</p>
+<p>Windward拥有药物开发和商业化权益，但这些权益附带未来里程碑付款及销售分成。即使药物成功，经济利润也需要在多个参与方之间分配。</p>
+<p>用费曼法，只需要掌握两个问题：</p>
+<p>对于Aggreko：一台发电设备从购买到报废，扣除全部维护、融资和更新成本后，实际为股东赚了多少钱？</p>
+<p>对于Windward：一款药物从授权引进到商业化，扣除研发失败成本、许可费、销售分成及融资稀释后，实际为股东留下多少价值？</p>
+<p>这两个问题比公司宣传的市场规模更接近投资本质。</p>
+<p><strong>本周最终判断：Aggreko值得进入成熟重资产企业的现金流研究池；Windward更适合作为药物授权经济学和临床风险定价案例。两家公司目前都还需要更多数据，才能作出有意义的价格判断。</strong></p></div><div class="sources"><h3>原报告中的可恢复资料链接</h3><ul><li><a href="https://www.sec.gov/Archives/edgar/data/2134090/000110465926126335/tmm-20261112xf1a.htm" target="_blank" rel="noopener noreferrer">Aggreko SEC F-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2145089/000119312526452536/d111653df1a.htm" target="_blank" rel="noopener noreferrer">Windward SEC F-1/A</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2145089/000119312526458885/d190875dfwp.htm" target="_blank" rel="noopener noreferrer">Windward SEC定价公告</a></li></ul><p>原始招股文件的名称及日期见各公司正文；未能恢复的对话内引文链接未伪造。</p></div><a class="back" href="#top">返回顶部 ↑</a></article>
 <article class="report" id="report-2026-11-09" data-date="2026-11-09" data-title="South Eastern Coalfields × Parabolic Technologies"><header class="report-header"><time datetime="2026-11-09">2026-11-09</time><h1>South Eastern Coalfields × Parabolic Technologies</h1></header><div class="report-body"><h2>South Eastern Coalfields（SECL）｜印度国有煤矿</h2>
 <p>DRHP 2026年11月1日版本，SEBI 11月4日公布。Coal India旗下，2026年9月底53矿（19露天、34地下），FY2026产1.763亿吨，占印度16.94%。矿权、矿山规模和运输资源；非炼焦原煤几乎全部产品收入，电力客户66.39%。风险能源转型、环保、运输、资源寿命和成本。</p>
 <table>
